@@ -8,7 +8,7 @@ Research companion and computational materials for an unpublished manuscript. No
 
 ## Start here
 
-- **Interactive companion:** `docs/index.html` (static site, no external libraries; open locally in a browser). On GitHub Pages, serve the `docs/` directory.
+- **Interactive companion:** [Open the live scientific website](https://ahafuaej-alt.github.io/PINN-HC/). The static site is also available locally at `docs/index.html`; it uses no external libraries.
 - **Corrected final solver and fixed-checkpoint evaluation:** `release_solver/`.
 - **Recorded configurations and references:** `docs/data/S01_training_configurations.csv` and `docs/data/S02_reference_evaluation.csv`.
 - **Source-to-result map:** `MAPPING.md` (current 26-figure numbering).
