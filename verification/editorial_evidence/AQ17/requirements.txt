@@ -1,0 +1,8 @@
+# Verified on the development machine, 17 September 2026
+torch==2.7.1+cu118
+numpy==2.4.4
+scipy==1.16.2
+matplotlib==3.10.8
+nbformat
+nbconvert
+optuna          # only for src/k1_optuna.py

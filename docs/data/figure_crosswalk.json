@@ -1,0 +1,236 @@
+[
+  {
+    "number": 1,
+    "caption": "Figure 1. Geometry and formulation of the 2D problem: the unit square with a homogeneous Dirichlet boundary condition and the initial profile sin(πx)sin(πy).",
+    "src": "assets/figures/figure-01.png",
+    "provenance": "Analytical setup",
+    "manuscript_sha256": "6f8effc82d29326c7ef122c2e37b277eeecadd7b39a836fe408cf4fc129fb611",
+    "display_sha256": "6f8effc82d29326c7ef122c2e37b277eeecadd7b39a836fe408cf4fc129fb611",
+    "archive_exact_match": "figures/out/figure01.png"
+  },
+  {
+    "number": 2,
+    "caption": "Figure 2. Network architecture for the 2D problem.",
+    "src": "assets/figures/figure-02.png",
+    "provenance": "Schematic",
+    "manuscript_sha256": "7a27ec7881f54d6bab2e2a32a4c87679509ae64bf7e38a747d8f9e3d1263a308",
+    "display_sha256": "7a27ec7881f54d6bab2e2a32a4c87679509ae64bf7e38a747d8f9e3d1263a308",
+    "archive_exact_match": "figures/out/figure02.png"
+  },
+  {
+    "number": 3,
+    "caption": "Figure 3. Estimated computational cost of one residual evaluation for second-order automatic differentiation and for the mixed formulation with central finite differences.",
+    "src": "assets/figures/figure-03.png",
+    "provenance": "Analytical operation-count estimate, not timing",
+    "manuscript_sha256": "8f4a318be6b7baddf7d8ed6c9eb7557664d06713eaf34d9a946f8275ae33b2c1",
+    "display_sha256": "8f4a318be6b7baddf7d8ed6c9eb7557664d06713eaf34d9a946f8275ae33b2c1",
+    "archive_exact_match": "figures/out/figure03.png"
+  },
+  {
+    "number": 4,
+    "caption": "Figure 4. Relative error as a function of time for training on the whole interval at once case and for sequential training over expanding time windows (time-marching) one.",
+    "src": "assets/figures/figure-04.png",
+    "provenance": "Historical image; digitized values, no matched-budget claim",
+    "manuscript_sha256": "3daf952c62dc6e8e4edb5f4d73b9bb8c46f063f2879018eef06d1da45bf0f208",
+    "display_sha256": "3daf952c62dc6e8e4edb5f4d73b9bb8c46f063f2879018eef06d1da45bf0f208",
+    "archive_exact_match": "verification/editorial_evidence/AQ08_AQ25/manuscript_figures/figure04.png"
+  },
+  {
+    "number": 5,
+    "caption": "Figure 5. Time resolved relative L2 errors for the models trained with and without pointwise relative weighting of the reference temperature loss.",
+    "src": "assets/figures/figure-05.png",
+    "provenance": "Historical image; digitized values",
+    "manuscript_sha256": "1521b98b0e2fdb92d9553a8e3f8ac7230f878e40ea4e784a551b0410a25a7a44",
+    "display_sha256": "1521b98b0e2fdb92d9553a8e3f8ac7230f878e40ea4e784a551b0410a25a7a44",
+    "archive_exact_match": "verification/editorial_evidence/AQ08_AQ25/manuscript_figures/figure05.png"
+  },
+  {
+    "number": 6,
+    "caption": "Figure 6. Relative L2 error as a function of time under equal weights and under explicit balancing of the loss function terms.",
+    "src": "assets/figures/figure-06.png",
+    "provenance": "Historical image; digitized values",
+    "manuscript_sha256": "faeb136d5e843a9f566e88febe9b0e99cb1c21cc48eb48d236f5e68dc9897926",
+    "display_sha256": "faeb136d5e843a9f566e88febe9b0e99cb1c21cc48eb48d236f5e68dc9897926",
+    "archive_exact_match": "verification/editorial_evidence/AQ08_AQ25/manuscript_figures/figure06.png"
+  },
+  {
+    "number": 7,
+    "caption": "Figure 7. Relative error for the adaptive activation function (sine plus a trainable mixture) and for a multilayer perceptron with a fixed tanh activation.",
+    "src": "assets/figures/figure-07.png",
+    "provenance": "Historical image; digitized values",
+    "manuscript_sha256": "cad5a3a40f735aedcb5d0643b117101869927f2862d02cd8fa9d851a8ebd16ef",
+    "display_sha256": "cad5a3a40f735aedcb5d0643b117101869927f2862d02cd8fa9d851a8ebd16ef",
+    "archive_exact_match": "verification/editorial_evidence/AQ08_AQ25/manuscript_figures/figure07.png"
+  },
+  {
+    "number": 8,
+    "caption": "Figure 8. Final relative L2 error for training with Adam alone and for sequential Adam-L-BFGS optimization.",
+    "src": "assets/figures/figure-08.png",
+    "provenance": "Recorded run, independent initializations and unequal budgets",
+    "manuscript_sha256": "5262320718123349ee6e7240d178fbb5f5fd703c8e3813796268c877c2e54c02",
+    "display_sha256": "5262320718123349ee6e7240d178fbb5f5fd703c8e3813796268c877c2e54c02",
+    "archive_exact_match": "verification/editorial_evidence/AQ08_AQ25/manuscript_figures/figure08.png"
+  },
+  {
+    "number": 9,
+    "caption": "Figure 9. Relative L2 error as a function of time for soft, hard and complementary enforcement approaches of the initial and boundary conditions.",
+    "src": "assets/figures/figure-09.png",
+    "provenance": "Historical image; digitized values, no matched-budget claim",
+    "manuscript_sha256": "74b948de4f9fdc4f48f11a220fc6ac962c3db355f39c6198def71220db38ab43",
+    "display_sha256": "74b948de4f9fdc4f48f11a220fc6ac962c3db355f39c6198def71220db38ab43",
+    "archive_exact_match": "verification/editorial_evidence/AQ08_AQ25/manuscript_figures/figure09.png"
+  },
+  {
+    "number": 10,
+    "caption": "Figure 10. The 3D problem unit cube: (a) Its geometry. (b) Its slice z = 0.5.",
+    "src": "assets/figures/figure-10.png",
+    "provenance": "Analytical setup",
+    "manuscript_sha256": "d974398cc338b94fc9e48e896896dc57d781aa87e500c674344d8004978913e6",
+    "display_sha256": "d974398cc338b94fc9e48e896896dc57d781aa87e500c674344d8004978913e6",
+    "archive_exact_match": "figures/out/figure10.png"
+  },
+  {
+    "number": 11,
+    "caption": "Figure 11. Neural network architecture for the 3D cube problem. The temperature u is obtained from the raw scalar network output through the hard enforcement representation.",
+    "src": "assets/figures/figure-11.png",
+    "provenance": "Schematic; raw scalar output Nθ",
+    "manuscript_sha256": "de575293e1b7852aaa5a06e2bfabf2dbfa4c562de814ad1e67796fb7daba5dda",
+    "display_sha256": "de575293e1b7852aaa5a06e2bfabf2dbfa4c562de814ad1e67796fb7daba5dda",
+    "archive_exact_match": ""
+  },
+  {
+    "number": 12,
+    "caption": "Figure 12. Illustrative sampling of the cube: 2500 interior points (blue) and 1500 boundary points (red). Boundary points are shown for visualization and do not enter a separate boundary condition penalty in the hard enforcement model",
+    "src": "assets/figures/figure-12.png",
+    "provenance": "Illustrative sampling, not actual training sample",
+    "manuscript_sha256": "db597e62c563e2cc1cf12dd85b2f855635545571a8bb02450b1f07b01cb6ca33",
+    "display_sha256": "db597e62c563e2cc1cf12dd85b2f855635545571a8bb02450b1f07b01cb6ca33",
+    "archive_exact_match": "figures/out/figure12.png"
+  },
+  {
+    "number": 13,
+    "caption": "Figure 13. Collocation points clouds (interior points in blue, boundary points in red) defining the computational domain for (a) the cylinder and (b) the sphere.",
+    "src": "assets/figures/figure-13.png",
+    "provenance": "Illustrative sampling",
+    "manuscript_sha256": "a5450958f66dad9508651798293c88c3ae5074e36c5a35ea674b412b4b80edb8",
+    "display_sha256": "a5450958f66dad9508651798293c88c3ae5074e36c5a35ea674b412b4b80edb8",
+    "archive_exact_match": "figures/out/figure13.png"
+  },
+  {
+    "number": 14,
+    "caption": "Figure 14. Dimensionless profile M recovered by the network, in the slice z = 0.5 at t = 1, for (a) the cube, (b) the cylinder and (c) the sphere. The profiles are evaluated on a 220 × 220 spatial grid at points satisfying w > 10⁻³. The annotated ranges correspond to the first and 99th percentiles of the sampled profile values.",
+    "src": "assets/figures/figure-14.png",
+    "provenance": "Final checkpoint profile; percentiles",
+    "manuscript_sha256": "c048bf31c41848680b3f44bf2668b370a06fb9f54a8a1489adfa80958ed05bf0",
+    "display_sha256": "c048bf31c41848680b3f44bf2668b370a06fb9f54a8a1489adfa80958ed05bf0",
+    "archive_exact_match": "figures/out/figure15.png"
+  },
+  {
+    "number": 15,
+    "caption": "Figure 15. Mean temperature curves for the seven training domains, normalized by their respective mean temperatures at t = 1 and plotted against the spectral time variable τ.",
+    "src": "assets/figures/figure-15.png",
+    "provenance": "Final checkpoint; endpoint-normalized means",
+    "manuscript_sha256": "cf82a8878184c39342627c0b4608bf0b0cc956c659571f903dda1b4eb14559de",
+    "display_sha256": "cf82a8878184c39342627c0b4608bf0b0cc956c659571f903dda1b4eb14559de",
+    "archive_exact_match": ""
+  },
+  {
+    "number": 16,
+    "caption": "Figure 16. Computational workflows of the per geometry 3D PINN solver (upper panel) and the unified spectrally normalized PINN model (lower panel). Analytical references support optimization in the former and validation in the latter. The first raw output in the upper panel is Nθ for hard enforcement and u for soft enforcement.",
+    "src": "assets/figures/figure-16.png",
+    "provenance": "Computational workflow schematic",
+    "manuscript_sha256": "946789402bb5087e438c981306ae1a3b994a7d4aabbb5695bab963fe796d0331",
+    "display_sha256": "946789402bb5087e438c981306ae1a3b994a7d4aabbb5695bab963fe796d0331",
+    "archive_exact_match": ""
+  },
+  {
+    "number": 17,
+    "caption": "Figure 17. Evolution of the 2D FEM reference field from the sinusoidal initial profile toward a source-supported steady state, with zero temperature on the boundary.",
+    "src": "assets/figures/figure-17.png",
+    "provenance": "Archived FEM data",
+    "manuscript_sha256": "e1e07e94e995d5c2413221855abbc2e95de08b3381c47febc79298c6630611b2",
+    "display_sha256": "e1e07e94e995d5c2413221855abbc2e95de08b3381c47febc79298c6630611b2",
+    "archive_exact_match": ""
+  },
+  {
+    "number": 18,
+    "caption": "Figure 18. Comparison of the temperature fields obtained: (a) with PINN and (b) with independent FEM calculation, and (c) the map of the absolute discrepancy between them.",
+    "src": "assets/figures/figure-18.png",
+    "provenance": "Historical artwork, label-only correction to FEM",
+    "manuscript_sha256": "377fd107a66bda8fd2c9a680bb340cc3f5daee7f46663adfa193b101508a82dd",
+    "display_sha256": "4c1cbc256f61e3fad965e15be0a780374543992cb3304954ef1023a7426413b4",
+    "archive_exact_match": ""
+  },
+  {
+    "number": 19,
+    "caption": "Figure 19. Time-resolved relative L2 error of the cube PINN against the analytical Fourier series and the independent FDM reference at ten positive dimensionless time instants, t = 0.1, 0.2, …, 1.0. The analytical comparison uses a spatial grid of 17 × 17 × 17 points.",
+    "src": "assets/figures/figure-19.png",
+    "provenance": "Recorded series errors and digitized FDM curve",
+    "manuscript_sha256": "9e35206bee2413789a62b18eb044a9848cef6695002aba80a83e9edfd6e36b1b",
+    "display_sha256": "9e35206bee2413789a62b18eb044a9848cef6695002aba80a83e9edfd6e36b1b",
+    "archive_exact_match": ""
+  },
+  {
+    "number": 20,
+    "caption": "Figure 20. Comparison of the cube PINN solution with the analytical Fourier-series reference in the slice z = 0.5. The columns show the PINN solution, the analytical reference, and their absolute difference, the rows correspond to t = 0.1, 0.25, 0.5, and 1.0.",
+    "src": "assets/figures/figure-20.png",
+    "provenance": "Fixed cube checkpoint and analytical series",
+    "manuscript_sha256": "087d665c3871a75debc976739b2191f732ec7680ec827e9a3807e990377658c2",
+    "display_sha256": "087d665c3871a75debc976739b2191f732ec7680ec827e9a3807e990377658c2",
+    "archive_exact_match": "figures/out/figure21.png"
+  },
+  {
+    "number": 21,
+    "caption": "Figure 21. Temperature fields at t = 0.5 in the slice (r, z) for (a) the cylinder and in the slice z = 0.5, a disc through the center, for (b) the sphere, showing the PINN solution, the analytical solution, the FDM solution and the absolute discrepancies |PINN – FDM| and |PINN – analytical|.",
+    "src": "assets/figures/figure-21.png",
+    "provenance": "Recorded specialist panels; weights unavailable",
+    "manuscript_sha256": "33c6fafe9e268b7571c02cd926774682b0c5f5556b807bb26fcc427b99a228ef",
+    "display_sha256": "33c6fafe9e268b7571c02cd926774682b0c5f5556b807bb26fcc427b99a228ef",
+    "archive_exact_match": "figures/static/figure22.png"
+  },
+  {
+    "number": 22,
+    "caption": "Figure 22. Time-resolved relative L2 errors for (a) the cylinder and (b) the sphere, comparing the PINN predictions against the FDM and analytical reference solutions at ten positive dimensionless time instants, t = 0.1, 0.2, …, 1.0. The cylinder comparison uses a 65 × 65 radial axial grid, while the sphere comparison uses 400 positive radial coordinates, excluding the center.",
+    "src": "assets/figures/figure-22.png",
+    "provenance": "Recorded specialist panels and digitized curves",
+    "manuscript_sha256": "870c7f5e874e9a3504792a8b58c9b811ac7b327199e583d73ade6147cc6e68b1",
+    "display_sha256": "870c7f5e874e9a3504792a8b58c9b811ac7b327199e583d73ade6147cc6e68b1",
+    "archive_exact_match": "figures/out/figure23.png"
+  },
+  {
+    "number": 23,
+    "caption": "Figure 23. Comparison of the temperature fields for the cube, the cylinder and the sphere in the slice z = 0.5 at t = 0.5. From left to right: the unified model solution, the analytical solution, and their absolute difference. The relative L2 errors indicated in the row headings are calculated over the interior points of the displayed slices using a uniform 160 × 160 spatial grid, whereas Table 7 reports errors over independently generated space–time test samples.",
+    "src": "assets/figures/figure-23.png",
+    "provenance": "Final checkpoint; slice-specific errors",
+    "manuscript_sha256": "4810e6458f7bb13b9276e3ed4177db69085f69bec9498967c86c152fafdaa23d",
+    "display_sha256": "4810e6458f7bb13b9276e3ed4177db69085f69bec9498967c86c152fafdaa23d",
+    "archive_exact_match": "figures/out/figure24.png"
+  },
+  {
+    "number": 24,
+    "caption": "Figure 24. Relative L2 error against the first eigenvalue for the training domains and the radius-transfer experiments. The shaded band indicates the range of first eigenvalues represented during training.",
+    "src": "assets/figures/figure-24.png",
+    "provenance": "Final checkpoint; radius transfer only",
+    "manuscript_sha256": "402f4c010c912b1f8833510dabf9740e52b969b2adf7848f5669a5e80719f4e2",
+    "display_sha256": "402f4c010c912b1f8833510dabf9740e52b969b2adf7848f5669a5e80719f4e2",
+    "archive_exact_match": "figures/out/figure25.png"
+  },
+  {
+    "number": 25,
+    "caption": "Figure 25. Evolution of the center temperature during heating from a zero initial condition for the unit cube, cylinder, and sphere. The predictions of the final unified spectrally normalized model are compared with the analytical reference solutions. The indicated PINN heating times correspond to the first crossing of 95% of the stationary reference temperature.",
+    "src": "assets/figures/figure-25.png",
+    "provenance": "Final checkpoint; center temperatures and common reference threshold",
+    "manuscript_sha256": "a0e7b1499e4134a72c6fd99eaa192c31603771b2af88ad7d2df7eb963eefa2bc",
+    "display_sha256": "a0e7b1499e4134a72c6fd99eaa192c31603771b2af88ad7d2df7eb963eefa2bc",
+    "archive_exact_match": ""
+  },
+  {
+    "number": 26,
+    "caption": "Figure 26. Methodological procedures for extending a verified 2D PINN model to a 3D solver (upper panel) and evaluating the applicability of the unified spectrally normalized model to a new domain (lower panel). Both procedures incorporate verification and conditional acceptance. Dashed outlines and arrows indicate corrective actions and repeated verification.",
+    "src": "assets/figures/figure-26.png",
+    "provenance": "Methodological procedure schematic",
+    "manuscript_sha256": "52591ae4d9d11c1c39af710e4ab90e2997d1c8533336a4b3ea6e3729bcc157fe",
+    "display_sha256": "52591ae4d9d11c1c39af710e4ab90e2997d1c8533336a4b3ea6e3729bcc157fe",
+    "archive_exact_match": ""
+  }
+]

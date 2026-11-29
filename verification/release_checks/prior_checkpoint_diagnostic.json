@@ -1,0 +1,149 @@
+{
+  "protocol": "fixed weights, CPU, space seed 777, time seed 77, 15000/train domain and 8000/transfer; corrected short cylinder separately evaluated; no training",
+  "training_mean": 0.001946062467631787,
+  "results": [
+    {
+      "domain": "\u043a\u0443\u0431",
+      "lambda1": 29.608813203268074,
+      "radius": null,
+      "height": null,
+      "correct_membership": false,
+      "correct_descriptor": false,
+      "rel_l2": 0.002433265392651339
+    },
+    {
+      "domain": "\u0446\u0438\u043b R=0.50 H=1.0",
+      "lambda1": 33.00234825287649,
+      "radius": 0.5,
+      "height": 1.0,
+      "correct_membership": false,
+      "correct_descriptor": false,
+      "rel_l2": 0.0018670351318757768,
+      "outside_fraction": 0.0
+    },
+    {
+      "domain": "\u0446\u0438\u043b R=0.40 H=1.0",
+      "lambda1": 46.01451666950675,
+      "radius": 0.4,
+      "height": 1.0,
+      "correct_membership": false,
+      "correct_descriptor": false,
+      "rel_l2": 0.0019386631540229864,
+      "outside_fraction": 0.0
+    },
+    {
+      "domain": "\u0446\u0438\u043b R=0.30 H=1.0",
+      "lambda1": 74.12722621160918,
+      "radius": 0.3,
+      "height": 1.0,
+      "correct_membership": false,
+      "correct_descriptor": false,
+      "rel_l2": 0.0026288194016577146,
+      "outside_fraction": 0.0
+    },
+    {
+      "domain": "\u0448\u0430\u0440 R=0.50",
+      "lambda1": 39.47841760435743,
+      "radius": 0.5,
+      "height": null,
+      "correct_membership": false,
+      "correct_descriptor": false,
+      "rel_l2": 0.0014679632031527074
+    },
+    {
+      "domain": "\u0448\u0430\u0440 R=0.42",
+      "lambda1": 55.950138328170965,
+      "radius": 0.42,
+      "height": null,
+      "correct_membership": false,
+      "correct_descriptor": false,
+      "rel_l2": 0.001400058023114879
+    },
+    {
+      "domain": "\u0448\u0430\u0440 R=0.35",
+      "lambda1": 80.56819919256618,
+      "radius": 0.35,
+      "height": null,
+      "correct_membership": false,
+      "correct_descriptor": false,
+      "rel_l2": 0.0018866329669471047
+    },
+    {
+      "domain": "\u0448\u0430\u0440 R=0.30",
+      "lambda1": 109.6622711232151,
+      "radius": 0.3,
+      "height": null,
+      "correct_membership": false,
+      "correct_descriptor": false,
+      "rel_l2": 0.004152863656073737
+    },
+    {
+      "domain": "\u0448\u0430\u0440 R=0.25",
+      "lambda1": 157.91367041742973,
+      "radius": 0.25,
+      "height": null,
+      "correct_membership": false,
+      "correct_descriptor": false,
+      "rel_l2": 0.007525250700737613
+    },
+    {
+      "domain": "\u0448\u0430\u0440 R=0.22",
+      "lambda1": 203.91744630349916,
+      "radius": 0.22,
+      "height": null,
+      "correct_membership": false,
+      "correct_descriptor": false,
+      "rel_l2": 0.01083900641672519
+    },
+    {
+      "domain": "\u0446\u0438\u043b R=0.25 H=1.0",
+      "lambda1": 102.4005798082379,
+      "radius": 0.25,
+      "height": 1.0,
+      "correct_membership": false,
+      "correct_descriptor": false,
+      "rel_l2": 0.00785046848566832,
+      "outside_fraction": 0.0
+    },
+    {
+      "domain": "\u0446\u0438\u043b R=0.20 H=1.0",
+      "lambda1": 154.4492534747589,
+      "radius": 0.2,
+      "height": 1.0,
+      "correct_membership": false,
+      "correct_descriptor": false,
+      "rel_l2": 0.021769425936882678,
+      "outside_fraction": 0.0
+    },
+    {
+      "domain": "\u0446\u0438\u043b R=0.50 H=0.7",
+      "lambda1": 43.27479364992868,
+      "radius": 0.5,
+      "height": 0.7,
+      "correct_membership": false,
+      "correct_descriptor": false,
+      "rel_l2": 2.3359677107910612,
+      "outside_fraction": 0.104125
+    },
+    {
+      "domain": "\u0446\u0438\u043b R=0.50 H=0.7",
+      "lambda1": 43.27479364992868,
+      "radius": 0.5,
+      "height": 0.7,
+      "correct_membership": true,
+      "correct_descriptor": false,
+      "rel_l2": 0.08643004157264983,
+      "outside_fraction": 0.0
+    },
+    {
+      "domain": "\u0446\u0438\u043b R=0.50 H=0.7",
+      "lambda1": 43.27479364992868,
+      "radius": 0.5,
+      "height": 0.7,
+      "correct_membership": true,
+      "correct_descriptor": true,
+      "rel_l2": 0.08805419443043275,
+      "outside_fraction": 0.0
+    }
+  ]
+}

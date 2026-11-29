@@ -1,0 +1,7 @@
+﻿Model,Reference,Resolution,Reference usage,Validation,Final test,Provenance / limitation
+2D square,FEM dataset,983 evaluation locations × 21 times,Mesh/time solver settings unavailable,"Monitoring every 2,000 Adam steps; not in loss","20,643 comparisons",Recorded; not independently reproduced from weights
+3D cube,Fourier series; FDM,"odd indices ≤41; 32 cells/edge; 7,680 FDM steps","8,000 fixed Sobol reference (seed 111)","6,000 validation Sobol (777)","20,000 test Sobol (999)",Fixed-checkpoint metrics independently reproduced
+3D cylinder,Fourier–Bessel; axisymmetric FDM,"24 radial, 16 odd axial; 64×64 cells","8,000 reference points","6,000 validation","20,000 held-out",Recorded; weights/raw prediction arrays unavailable
+3D sphere,Radial sine series; radial FDM,150 modes; 400 radial cells,"8,000 reference points","6,000 validation","20,000 held-out",Recorded; exact center excluded in radial comparison; corrected analytic limit supplied
+Unified seven domains,Analytical zero-initial series,same working series truncations,Not in optimization loss,"4,000/domain seeds 321 and 9; selection/stopping","15,000/domain seeds 777 and 77",Unregularized test norm; arithmetic mean of 7 relative errors
+Transfer,Analytical zero-initial series,same working series truncations,No retraining,Training-family descriptor statistics fixed,"8,000/domain seeds 777 and 77",Explicit physical membership; six evaluated domains

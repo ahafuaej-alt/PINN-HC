@@ -1,0 +1,16 @@
+{
+  "source_notebook": "Classic.ipynb",
+  "original_notebook_sha256": "36a5647da9126b13ace52be6244bbe59d92b99327630a7b5ae6daeac27665b1b",
+  "fem_spatial_nodes": 983,
+  "time_instants": 21,
+  "space_time_comparisons": 20643,
+  "recorded_metrics": [
+    "МЕТРИКИ СРАВНЕНИЯ PINN vs COMSOL",
+    "Относительная ошибка (Relative Error): 6.3705e-03",
+    "Среднеквадратичная ошибка (RMSE):      1.0499e-03",
+    "Средняя абсолютная ошибка (MAE):       6.3053e-04",
+    "Максимальная ошибка (Max Error):       5.5250e-03",
+    "Коэффициент детерминации (R²):         0.9999"
+  ],
+  "plot_arrays": "100x100 cubic interpolation grids from the historical Plotly output"
+}

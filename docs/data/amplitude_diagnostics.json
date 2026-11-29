@@ -1,0 +1,72 @@
+{
+  "protocol": "baseline checkpoint, fixed seed 777 space and 1 time, 15000/domain; no retraining; CPU",
+  "results": [
+    {
+      "domain": "cube",
+      "n": 15000,
+      "rel_l2": 0.13867178089515977,
+      "scale_c": 0.8661743204613241,
+      "profile_residual": 0.036339376888616826,
+      "pearson_r": 0.997715481318219,
+      "reference_energy": 34.19900562052059
+    },
+    {
+      "domain": "cyl5010",
+      "n": 15000,
+      "rel_l2": 0.04998855091924168,
+      "scale_c": 0.9636177992995059,
+      "profile_residual": 0.03428105446445716,
+      "pearson_r": 0.9983430989482919,
+      "reference_energy": 29.39500006553585
+    },
+    {
+      "domain": "cyl4010",
+      "n": 15000,
+      "rel_l2": 0.20099454575397685,
+      "scale_c": 1.1691519899493448,
+      "profile_residual": 0.10856524176290877,
+      "pearson_r": 0.9875799413196785,
+      "reference_energy": 15.551336944341877
+    },
+    {
+      "domain": "cyl3010",
+      "n": 15000,
+      "rel_l2": 0.6483837299241719,
+      "scale_c": 1.3944834291443224,
+      "profile_residual": 0.5145719438145102,
+      "pearson_r": 0.8607544709661485,
+      "reference_energy": 6.152357823308202
+    },
+    {
+      "domain": "sph50",
+      "n": 15000,
+      "rel_l2": 0.13329188273833295,
+      "scale_c": 1.1273205632839736,
+      "profile_residual": 0.03944870300767947,
+      "pearson_r": 0.9981719494393543,
+      "reference_energy": 22.142437969665714
+    },
+    {
+      "domain": "sph42",
+      "n": 15000,
+      "rel_l2": 0.34103038232170413,
+      "scale_c": 1.3121954696590235,
+      "profile_residual": 0.13724325262440878,
+      "pearson_r": 0.9874055900183815,
+      "reference_energy": 11.302650570921035
+    },
+    {
+      "domain": "sph35",
+      "n": 15000,
+      "rel_l2": 0.5330432300392487,
+      "scale_c": 1.350294426381754,
+      "profile_residual": 0.4017821548260418,
+      "pearson_r": 0.9204451559392745,
+      "reference_energy": 5.533022201715003
+    }
+  ],
+  "mean_rel_l2": 0.29220058608454796,
+  "mean_profile_residual": 0.18174738962694614,
+  "pooled_rel_l2": 0.24113001988863847,
+  "pooled_profile_residual": 0.1562116844324817
+}

@@ -1,0 +1,209 @@
+[
+ {
+  "name": "figure01",
+  "px": [
+   1979,
+   1705
+  ],
+  "dpi": 613,
+  "width_cm": 8.2
+ },
+ {
+  "name": "figure02",
+  "px": [
+   3614,
+   1313
+  ],
+  "dpi": 612,
+  "width_cm": 15.0
+ },
+ {
+  "name": "figure03",
+  "px": [
+   2171,
+   1729
+  ],
+  "dpi": 613,
+  "width_cm": 9.0
+ },
+ {
+  "name": "figure04",
+  "px": [
+   3136,
+   1817
+  ],
+  "dpi": 613,
+  "width_cm": 13.0
+ },
+ {
+  "name": "figure05",
+  "px": [
+   3136,
+   1817
+  ],
+  "dpi": 613,
+  "width_cm": 13.0
+ },
+ {
+  "name": "figure06",
+  "px": [
+   3133,
+   1826
+  ],
+  "dpi": 612,
+  "width_cm": 13.0
+ },
+ {
+  "name": "figure07",
+  "px": [
+   3133,
+   1826
+  ],
+  "dpi": 612,
+  "width_cm": 13.0
+ },
+ {
+  "name": "figure08",
+  "px": [
+   2169,
+   1575
+  ],
+  "dpi": 612,
+  "width_cm": 9.0
+ },
+ {
+  "name": "figure09",
+  "px": [
+   3133,
+   1826
+  ],
+  "dpi": 612,
+  "width_cm": 13.0
+ },
+ {
+  "name": "figure10",
+  "px": [
+   3734,
+   1895
+  ],
+  "dpi": 612,
+  "width_cm": 15.5
+ },
+ {
+  "name": "figure11",
+  "px": [
+   3619,
+   1157
+  ],
+  "dpi": 613,
+  "width_cm": 15.0
+ },
+ {
+  "name": "figure12",
+  "px": [
+   1929,
+   2018
+  ],
+  "dpi": 612,
+  "width_cm": 8.0
+ },
+ {
+  "name": "figure13",
+  "px": [
+   3614,
+   1894
+  ],
+  "dpi": 612,
+  "width_cm": 15.0
+ },
+ {
+  "name": "figure14",
+  "px": [
+   3858,
+   1772
+  ],
+  "dpi": 612,
+  "width_cm": 16.0
+ },
+ {
+  "name": "figure15",
+  "px": [
+   3858,
+   1208
+  ],
+  "dpi": 612,
+  "width_cm": 16.0
+ },
+ {
+  "name": "figure16",
+  "px": [
+   3133,
+   1774
+  ],
+  "dpi": 612,
+  "width_cm": 13.0
+ },
+ {
+  "name": "figure18",
+  "px": [
+   3740,
+   1082
+  ],
+  "dpi": 613,
+  "width_cm": 15.5
+ },
+ {
+  "name": "figure20",
+  "px": [
+   3136,
+   1771
+  ],
+  "dpi": 613,
+  "width_cm": 13.0
+ },
+ {
+  "name": "figure21",
+  "px": [
+   3856,
+   4252
+  ],
+  "dpi": 612,
+  "width_cm": 16.0
+ },
+ {
+  "name": "figure23",
+  "px": [
+   3858,
+   1509
+  ],
+  "dpi": 612,
+  "width_cm": 16.0
+ },
+ {
+  "name": "figure24",
+  "px": [
+   3856,
+   3293
+  ],
+  "dpi": 612,
+  "width_cm": 16.0
+ },
+ {
+  "name": "figure25",
+  "px": [
+   3255,
+   1854
+  ],
+  "dpi": 612,
+  "width_cm": 13.5
+ },
+ {
+  "name": "figure26",
+  "px": [
+   3136,
+   1689
+  ],
+  "dpi": 613,
+  "width_cm": 13.0
+ }
+]

@@ -1,0 +1,61 @@
+{
+  "source_notebook": "pinn3d_confirm_itog_(2).ipynb",
+  "source_sha256": "c4cb12dd9e5736ec11e9eb0a819a83f5be486598b3ead307e113e22ee13ccd0b",
+  "geometry": {
+    "cylinder": {
+      "cell_index": 24,
+      "relative_l2": 0.0043,
+      "r2": 0.99997,
+      "rmse": 0.000542,
+      "max_absolute_error": 0.00698,
+      "runtime_seconds": 11241,
+      "training_config": [
+        "cfg_cyl=base_cfg(bc_ic=\"soft\",time_marching=True,causal=True,relative_anchor=True,activation=\"adaptive\",",
+        "                 lbfgs=True,width=128,depth=4,adam_per_window=800,lbfgs_iters=5000,",
+        "                 n_colloc=8000,n_anchor=8000,n_bc=5000,n_ic=5000,windows=[0.1,0.2,0.3,0.5,0.7,0.8,0.85,0.9,0.95,0.97,1.0])"
+      ],
+      "recorded_log": [
+        "  [цилиндр] окно t<=0.10: val L2=2.1971",
+        "  [цилиндр] окно t<=0.20: val L2=1.2887",
+        "  [цилиндр] окно t<=0.30: val L2=0.6996",
+        "  [цилиндр] окно t<=0.50: val L2=0.5160",
+        "  [цилиндр] окно t<=0.70: val L2=0.3664",
+        "  [цилиндр] окно t<=0.80: val L2=0.1888",
+        "  [цилиндр] окно t<=0.85: val L2=0.1449",
+        "  [цилиндр] окно t<=0.90: val L2=0.1183",
+        "  [цилиндр] окно t<=0.95: val L2=0.0913",
+        "  [цилиндр] окно t<=0.97: val L2=0.0934",
+        "  [цилиндр] окно t<=1.00: val L2=0.0722",
+        "ЦИЛИНДР  L2=0.0043  R2=0.99997  RMSE=5.42e-04  max=6.98e-03  время=11241 c"
+      ]
+    },
+    "sphere": {
+      "cell_index": 25,
+      "relative_l2": 0.0068,
+      "r2": 0.99993,
+      "rmse": 0.000836,
+      "max_absolute_error": 0.0149,
+      "runtime_seconds": 11195,
+      "training_config": [
+        "cfg_sph=base_cfg(bc_ic=\"soft\",time_marching=True,causal=True,relative_anchor=True,activation=\"adaptive\",",
+        "                 lbfgs=True,width=128,depth=4,adam_per_window=1000,lbfgs_iters=7000,",
+        "                 n_colloc=8000,n_anchor=8000,n_bc=5000,n_ic=5000,windows=[0.1,0.15,0.2,0.35,0.5,0.7,0.8,0.85,0.9,0.95,0.97,1.0])"
+      ],
+      "recorded_log": [
+        "  [шар] окно t<=0.10: val L2=3.0875",
+        "  [шар] окно t<=0.15: val L2=2.2141",
+        "  [шар] окно t<=0.20: val L2=1.4635",
+        "  [шар] окно t<=0.35: val L2=0.5473",
+        "  [шар] окно t<=0.50: val L2=0.3479",
+        "  [шар] окно t<=0.70: val L2=0.1126",
+        "  [шар] окно t<=0.80: val L2=0.1299",
+        "  [шар] окно t<=0.85: val L2=0.0769",
+        "  [шар] окно t<=0.90: val L2=0.0517",
+        "  [шар] окно t<=0.95: val L2=0.0526",
+        "  [шар] окно t<=0.97: val L2=0.0371",
+        "  [шар] окно t<=1.00: val L2=0.0419",
+        "ШАР  L2=0.0068  R2=0.99993  RMSE=8.36e-04  max=1.49e-02  время=11195 c"
+      ]
+    }
+  }
+}

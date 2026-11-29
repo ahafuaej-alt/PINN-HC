@@ -1,0 +1,49 @@
+[
+  {
+    "geometry": "cube",
+    "grid_interior_points": 44,
+    "active_nodes": 85184,
+    "numerical_lambda1": 29.596789343127625,
+    "analytical_lambda1": 29.608813203268074,
+    "tabulated_lambda1": 29.6,
+    "difference_from_table": -0.0032106568723762052,
+    "matches_table_to_two_decimals": true,
+    "relative_eigenresidual": 4.049658495782432e-10,
+    "relative_error_vs_analytical": 0.000406090580460039
+  },
+  {
+    "geometry": "sphere_R0.50",
+    "grid_interior_points": 44,
+    "active_nodes": 47600,
+    "numerical_lambda1": 38.43044316974998,
+    "analytical_lambda1": 39.47841760435743,
+    "tabulated_lambda1": 38.43,
+    "difference_from_table": 0.0004431697499782672,
+    "matches_table_to_two_decimals": true,
+    "relative_eigenresidual": 2.5807759906771845e-10,
+    "relative_error_vs_analytical": 0.026545502535334276
+  },
+  {
+    "geometry": "sphere_R0.35",
+    "grid_interior_points": 44,
+    "active_nodes": 16368,
+    "numerical_lambda1": 77.42306563755949,
+    "analytical_lambda1": 80.56819919256618,
+    "tabulated_lambda1": 77.42,
+    "difference_from_table": 0.0030656375594872998,
+    "matches_table_to_two_decimals": true,
+    "relative_eigenresidual": 8.475427595604895e-12,
+    "relative_error_vs_analytical": 0.03903691017704769
+  },
+  {
+    "geometry": "ellipsoid_0.50_0.40_0.30",
+    "grid_interior_points": 44,
+    "active_nodes": 22872,
+    "numerical_lambda1": 66.97111845141382,
+    "analytical_lambda1": null,
+    "tabulated_lambda1": 66.97,
+    "difference_from_table": 0.0011184514138165014,
+    "matches_table_to_two_decimals": true,
+    "relative_eigenresidual": 2.2555333236156527e-10
+  }
+]

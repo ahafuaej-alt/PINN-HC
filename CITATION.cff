@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use these computational materials, please cite this software and the associated unpublished manuscript when bibliographic details become available."
+title: "Scaling PINN for Transient Heat Conduction: From a 2D Model to a 3D Solver and a Unified Model for a Family of Domains"
+type: software
+repository-code: "https://github.com/ahafuaej-alt/PINN-HC"
+license: MIT
+authors:
+  - family-names: Belkin
+    given-names: Daniil S.
+    affiliation: Sirius University of Science and Technology
+  - family-names: Alhaj Hasan
+    given-names: Adnan F.
+    affiliation: Sirius University of Science and Technology
+  - family-names: Koroleva
+    given-names: Anastasia P.
+    affiliation: Sirius University of Science and Technology
+keywords:
+  - physics-informed neural networks
+  - transient heat conduction
+  - spectral normalization
+  - Dirichlet eigenvalue

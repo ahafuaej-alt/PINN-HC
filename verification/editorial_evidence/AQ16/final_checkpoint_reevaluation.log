@@ -1,0 +1,39 @@
+Device: NVIDIA GeForce GTX 1060 3GB
+E1-E3 off: the heavy cube references (VAL/TEST/GRID/ANCH) are not built
+training (7 shapes): ['cube', 'cyl5010', 'cyl4010', 'cyl3010', 'sph50', 'sph42', 'sph35']
+zero-shot (interpolation): ['cyl4510', 'sph38'] | out-of-family: ['ell', 'cylP']
+figure missing: ../runtime/headline\K1_SPEC_mastercurve.png
+figure missing: ../runtime/headline\K1_SPEC_extrapolation.png
+figure missing: ../runtime/headline\K1_SPEC_heating.png
+========================================================================
+SUMMARY OF THE EXPERIMENTS
+========================================================================
+
+files: 
+results archived to [local path removed]/results_k1.zip
+>>> spectral model u=(q/a l1)(1-exp(-a l1 t))*w*M [master curve] | τ=1 RISE=1 DESC=1 ACT4=1 GWN=1 in_dim=11 | width=128 depth=5 ncol=2500 Adam=2000 LBFGS 300x<=20
+    cube         λ₁=29.61  q/(a·λ₁)=0.0675
+    cylinder R=0.50 λ₁=33.00  q/(a·λ₁)=0.0606
+    cylinder R=0.40 λ₁=46.01  q/(a·λ₁)=0.0435
+    cylinder R=0.30 λ₁=74.13  q/(a·λ₁)=0.0270
+    sphere R=0.50 λ₁=39.48  q/(a·λ₁)=0.0507
+    sphere R=0.42 λ₁=55.95  q/(a·λ₁)=0.0357
+    sphere R=0.35 λ₁=80.57  q/(a·λ₁)=0.0248
+
+--- training shapes ---
+  cube         rel_L2=0.0024
+  cylinder R=0.50 rel_L2=0.0019
+  cylinder R=0.40 rel_L2=0.0019
+  cylinder R=0.30 rel_L2=0.0026
+  sphere R=0.50 rel_L2=0.0015
+  sphere R=0.42 rel_L2=0.0014
+  sphere R=0.35 rel_L2=0.0019
+  mean=0.0019
+--- size transfer (outside the training range) ---
+  sphere R=0.30 (λ₁=109.7) rel_L2=0.0042
+  sphere R=0.25 (λ₁=157.9) rel_L2=0.0075
+  sphere R=0.22 (λ₁=203.9) rel_L2=0.0108
+  cylinder R=0.25 (λ₁=102.4) rel_L2=0.0079
+  cylinder R=0.20 (λ₁=154.4) rel_L2=0.0218
+  cylinder R=0.50 (λ₁=43.3) rel_L2=2.3360
+checkpoint -> weights/e4_unified_spectral_gwn.pt

@@ -1,0 +1,32 @@
+{
+  "configuration": {
+    "width": 16,
+    "hidden_layers": 3,
+    "collocation_per_domain": 64,
+    "adam_steps": 2,
+    "lbfgs_chunk_max_iter": 2,
+    "lbfgs_max_chunks": 1,
+    "patience": 1,
+    "lr": 0.0016,
+    "fd_step": 0.0001,
+    "seed": 42,
+    "device": "cpu",
+    "smoke": true
+  },
+  "validation_trace": [
+    {
+      "stage": "Adam",
+      "iteration": 2,
+      "validation": 0.9037222500795304
+    },
+    {
+      "stage": "L-BFGS",
+      "chunk": 1,
+      "nominal_iteration_cap": 2,
+      "validation": 0.9029947359466943,
+      "selected": true
+    }
+  ],
+  "elapsed_s": 0.10026741027832031,
+  "provenance": "new training; smoke runs are not scientific accuracy results"
+}
