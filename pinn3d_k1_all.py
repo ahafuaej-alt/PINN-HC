@@ -23,23 +23,18 @@
 # OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 # SOFTWARE.
 
-"""All experiments of the paper in one file.
+"""Historical standalone script for experiments E1–E5.
 
 Belkin, Alhaj Hasan, Koroleva, "Scaling PINN for Transient Heat Conduction" (unpublished manuscript).
 
-Assembled from pinn3d_k1_experiments.ipynb and src/k1_idea2_spectral.py, which
-is not part of the notebook although it gives the 0.19% result. The code is
-verbatim; comments and figure labels were translated from Russian, and the
-three structural edits are marked "[merged]" where they occur. The notebook
-keeps the original wording and its markdown narrative.
+The script draws on pinn3d_k1_experiments.ipynb and includes a standalone spectral-model section.
+The repository's release_solver package provides the corrected fixed-checkpoint evaluation.
 
-    python pinn3d_k1_all.py              # everything, hours on a GTX 1060
-    K1_SMOKE=1 python pinn3d_k1_all.py   # token budgets, minutes, NOT the
-                                         # numbers of the paper
+    python pinn3d_k1_all.py              # Historical experiment settings
+    K1_SMOKE=1 python pinn3d_k1_all.py   # Reduced settings for an execution check
 
-Output goes to $K1_OUT (default ./save_k1); no absolute paths. Sections are
-selected by the RUN_E* flags below or by environment variables of the same
-name. Result-to-script map: MAPPING.md. Versions: requirements.txt.
+Outputs are written to K1_OUT (default ./save_k1). RUN_E* flags select experiment sections.
+See MAPPING.md for the results map.
 """
 # ---------------------------------------------------------------------------
 # Section 0. Environment
@@ -84,7 +79,7 @@ RUN_E4 = _flag("RUN_E4", True)                 # unified SDF model + zero-shot (
 RUN_E4_SPECIALISTS = _flag("RUN_E4_SPECIALISTS", False)    # per-shape specialists; redundant for the
                               # 7-shape family, the unified model is <1% on each
 FORCE_RETRAIN = _flag("FORCE_RETRAIN", False)         # True = ignore checkpoints and retrain
-N_SEEDS = 5                   # seeds in E2; 3 is enough
+N_SEEDS = 5                   # Number of random seeds in E2
 COLAB_BUDGET = _flag("COLAB_BUDGET", False)          # Colab (T4/A100 16GB+): full sizes, 30k points
 FULL_WIDTH, FULL_DEPTH = 256, 5
 # collocation points per step: 8000 on a 3 GB GTX 1060; lower it (6000/4000)
@@ -106,7 +101,7 @@ def base_cfg(**kw):
              rel_eps=0.1, causal_eps=2.0, eval_every=500, use_anchor=True)
     c.update(kw); return c
 
-# --- [merged] smoke-test budget -------------------------------------------
+# --- Smoke-test budget -------------------------------------------
 # K1_SMOKE=1 shrinks every budget so that the whole pipeline can be executed
 # in minutes on a CPU. It does not reproduce the numbers of the paper.
 if K1_SMOKE:
@@ -123,7 +118,7 @@ if K1_SMOKE:
                       n_colloc=256, n_bc=128, n_ic=128, n_anchor=256,
                       windows=[0.5, 1.0], adam_per_window=10, eval_every=10))
         return c
-    print("[K1_SMOKE] token budgets in use - results are NOT the paper's.")
+    print("[K1_SMOKE] Reduced settings for an execution check only.")
 
 
 # --------------------------------------------------------------------------
@@ -131,7 +126,7 @@ if K1_SMOKE:
 # --------------------------------------------------------------------------
 
 def analytic(x,y,z,t,a=A_COEFF,q=Q_SOURCE,N=41,chunk=256):
-    # [merged] summed over chunks of points: one pass over the 54,043-point
+    # Sum over chunks of points: one pass over the 54,043-point
     # reference grid needed 3.7 GB; the sum is unchanged term by term
     x,y,z,t=(np.asarray(v,dtype=np.float64) for v in (x,y,z,t))
     odd=np.arange(1,N+1,2); n,m,p=np.meshgrid(odd,odd,odd,indexing="ij")
@@ -196,9 +191,9 @@ if RUN_E1 or RUN_E2 or RUN_E3:
     GX,GY,GZ,GT=np.meshgrid(gx,gx,gx,gt_,indexing="ij")
     GRID_P=np.column_stack([GX.ravel(),GY.ravel(),GZ.ravel(),GT.ravel()]); Xg=tt(GRID_P); GU=analytic_at(GRID_P)
     ANCH_P=sobol(512 if K1_SMOKE else 8000,111); Xa=tt(ANCH_P); Ua=tt(analytic_at(ANCH_P))
-    print("held-out:", TEST_P.shape, "| якоря:", ANCH_P.shape)
+    print("held-out:", TEST_P.shape, "| anchors:", ANCH_P.shape)
 else:
-    print("E1-E3 выключены — тяжёлые эталоны куба (VAL/TEST/GRID/ANCH) не строятся")
+    print("E1–E3 disabled. Cube reference sets (VAL, TEST, GRID, ANCH) are skipped.")
 
 
 # --------------------------------------------------------------------------
@@ -666,7 +661,7 @@ def geom_fdm_ref(fname,w_np,has_analytic):
         return lambda tv,P: trilinear(g,s[tv],P)
     return fdm_ref_richardson(fname,w_np)
 
-# --- [merged] smoke-test budget for the finite-difference references -------
+# --- Smoke-test budget for the finite-difference references -------
 # The explicit FDM reference at N = 64 needs about 3 x 10^4 time steps on a
 # 65^3 grid. Under K1_SMOKE the grid is coarsened so the pipeline can be
 # executed quickly; the resulting reference is far too crude for the paper.
@@ -1193,8 +1188,7 @@ if RUN_E4 and RUN_E5:
 # Section 6. Transfer to a family of geometries: the spectrally normalized model (final K1 result)
 # --------------------------------------------------------------------------
 
-# [merged] The notebook displayed these pre-rendered figures inline through
-# IPython.display; in a plain script we only report where they are.
+# Report the paths of the saved figures.
 import os
 for _f in ("K1_SPEC_mastercurve.png", "K1_SPEC_extrapolation.png",
            "K1_SPEC_heating.png"):
@@ -1260,8 +1254,7 @@ print("Файлы:", ", ".join(sorted(f for f in os.listdir(SAVE_DIR) if f.endsw
 # Artifact download (Colab only)
 # --------------------------------------------------------------------------
 
-# [merged] The notebook offered a Colab download here. As a script we simply
-# archive the output directory next to it.
+# Archive the output directory.
 import shutil
 try:
     _arch = shutil.make_archive(os.path.join(SAVE_DIR, "..", "results_k1"),
@@ -1362,14 +1355,12 @@ def compose_u(net,X,wt):
     tf=(1.0-torch.exp(-A*lam*X[:,3:4])) if RISE else X[:,3:4]
     u=(Q/(A*lam))*tf*w*raw[:,0:1]                    # СПЕКТРАЛЬНАЯ нормировка амплитуды
     return u, raw[:,1:2], raw[:,2:3], raw[:,3:4]
-# [merged] was: g[fn].__globals__["compose_u"] = compose_u -- in a
-# single module the rebinding of compose_u above is already visible
-# to residual_u and eval_u, so no injection is needed.
+# The residual and evaluation functions use the active module-level compose_u.
 IN_DIM=8+(1 if (TAU and not RISE) else 0)+(NG if DESC else 0)
 
 W=int(E("K1_WIDTH",128)); D=int(E("K1_DEPTH",5)); NCOL=int(E("K1_NCOL",2500))
 ADAM=int(E("K1_ADAM",2000)); LB_CHUNK=int(E("K1_LBFGS_CHUNK",300)); LB_MAX=int(E("K1_LBFGS_MAXCHUNKS",20)); PAT=int(E("K1_PATIENCE",5)); LR=float(E("K1_LR",1.6e-3))
-# --- [merged] smoke-test budget for the spectral model --------------------
+# --- Smoke-test budget for the spectral model --------------------
 if K1_SMOKE:
     W, D, NCOL, ADAM, LB_CHUNK, LB_MAX = 16, 2, 128, 20, 10, 1
 ckpt=os.environ.get("K1_CKPT",os.path.join(SAVE_DIR, "e4_unified_spectral.pt"))

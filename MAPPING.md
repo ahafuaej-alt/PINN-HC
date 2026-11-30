@@ -1,4 +1,4 @@
-# Current manuscript results map (version 35)
+# Manuscript results and reproducibility map
 
 Original archive filenames are retained and may use older numbering. The website gallery is authoritative for the current 26 figure numbers. Historical records, digitized values and fixed-checkpoint evaluations are distinct.
 
@@ -9,7 +9,7 @@ Original archive filenames are retained and may use older numbering. The website
 | 5 | `results/model_final.pt`, `results/metrics_final.json` | Checkpoint verification |
 | 6 | Cube as Table 5; `experiments/notebooks/cylinder_sphere_executed.ipynb`, `results/historical_table6/table6_notebook_evidence.json` | Curved-domain values recorded |
 | 7 | `weights/e4_unified_spectral_gwn.pt`, `release_solver/evaluate.py`, `results/release_family_evaluation.json` | Fixed checkpoint reevaluated |
-| 8 | `verification/recompute_table8.py`, `results/table8_eigenvalues.json`; printed 24³/44³/64³ values in website table | 44³ recorded computation; 24³/64³ manuscript values; ellipsoid no independent reference |
+| 8 | `verification/recompute_table8.py`, `results/table8_eigenvalues.json`; reported 24³/44³/64³ values in the companion table | 44³ recorded computation; 24³/64³ manuscript values; ellipsoid no independent reference |
 
 | Figure | Current artwork | Evidence category | Historical source match (if byte-identical) |
 |---|---|---|---|

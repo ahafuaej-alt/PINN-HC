@@ -84,7 +84,7 @@ def base_cfg(**kw):
     c.update(kw); return c
 
 
-# --- [merged] smoke-test budget -------------------------------------------
+# --- Smoke-test budget -------------------------------------------
 # SMOKE=1 shrinks every budget so the whole file runs in minutes on a CPU.
 # It verifies that the code executes; the numbers are NOT the paper's.
 if SMOKE:
@@ -96,7 +96,7 @@ if SMOKE:
                       n_colloc=256, n_bc=128, n_ic=128, n_anchor=256,
                       windows=[0.5, 1.0], adam_per_window=10, eval_every=10))
         return c
-    print("[SMOKE] token budgets in use - results are NOT the paper's.")
+    print("[SMOKE] Reduced settings for an execution check only.")
 
 
 # --------------------------------------------------------------------------
@@ -104,7 +104,7 @@ if SMOKE:
 # --------------------------------------------------------------------------
 
 def analytic(x,y,z,t,a=A_COEFF,q=Q_SOURCE,N=41,chunk=256):
-    # [merged] summed over chunks of points: one pass over the 54,043-point
+    # Sum over chunks of points: one pass over the 54,043-point
     # reference grid needed 3.7 GB; the sum is unchanged term by term
     x,y,z,t=(np.asarray(v,dtype=np.float64) for v in (x,y,z,t))
     odd=np.arange(1,N+1,2); n,m,p=np.meshgrid(odd,odd,odd,indexing="ij")
@@ -733,7 +733,7 @@ if "C" in PART:
 # Artifact download (Colab only)
 # --------------------------------------------------------------------------
 
-# [merged] the notebook offered a Colab download here
+# Archive the output directory.
 import shutil
 try:
     print('results archived to',

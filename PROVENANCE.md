@@ -1,8 +1,10 @@
-# Public-copy metadata normalization
+# Computational archive provenance
 
-The original computational archive is preserved separately. The following text files were adjusted for journal-neutral citation, licensing, or removal of local machine paths. Numerical data and model weights are unchanged.
+The authors retain the original computational archive separately. The initial public deposit updated citations and licensing information and removed machine-specific paths from selected text files. The deposit preserved the numerical data and model weights.
 
-| File | Original SHA-256 | Public copy SHA-256 |
+The checksums below identify the original files and their counterparts in the [initial public deposit](https://github.com/ahafuaej-alt/PINN-HC/tree/748fb1cbabbbb93627d3381b6ca070307d227fcc). See [MANIFEST.tsv](MANIFEST.tsv) for the current repository inventory.
+
+| File | Original SHA-256 | Initial public deposit SHA-256 |
 |---|---|---|
 | `pinn3d_k1_all.py` | `0831b5f941cf4d029d1e0e4b528f441e34b63bc962157e106b2b07432d8edb45` | `f767097005da2d78e23934800f6aa8d51466f3ae875b8513fcd4ea6c90da9d28` |
 | `experiments/unified_model.py` | `3163b55117ed20737c767fe9a15d1796a07a1af7e7c68c8c5a4301c5b9451029` | `5fc7f5ffc8e796f037b76a33f893ca0ecc5d0089975274a83a9a06c6bfde2b4e` |

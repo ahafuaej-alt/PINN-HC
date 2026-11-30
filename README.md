@@ -13,7 +13,8 @@ Research companion and computational materials for an unpublished manuscript. No
 - **Recorded configurations and references:** `docs/data/S01_training_configurations.csv` and `docs/data/S02_reference_evaluation.csv`.
 - **Source-to-result map:** `MAPPING.md` (current 26-figure numbering).
 - **Historical experiment sources and evidence:** `experiments/`, `src/`, `verification/editorial_evidence/`, `results/`, `weights/`, `figures/`. They retain their original file numbering and observed outputs; use the corrected solver for new unified evaluations.
-- **Provenance and known limitations:** `VERIFICATION.md` and `docs/RELEASE_SCOPE.md`.
+- **Verification and limitations:** [Verification of reported results](VERIFICATION.md), [release scope](docs/RELEASE_SCOPE.md), and [historical curved-domain figures](CURVED_DOMAIN_EXPERIMENTS.md).
+- **Archive provenance:** [Initial deposit and checksums](PROVENANCE.md).
 
 ## Reproduce the final model without retraining
 
