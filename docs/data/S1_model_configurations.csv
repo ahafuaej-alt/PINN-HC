@@ -1,0 +1,198 @@
+﻿record,field,value
+C01,Experiment type,Original training run
+C01,Model / workload,2D square reference model
+C01,Input → output,3 → 1
+C01,Architecture,6 × 128
+C01,Total / active parameters,"83,201 / 83,201"
+C01,Activation,First layer sine; remaining five GELU
+C01,Precision,FP32
+C01,Sampling / data,"20,000 interior + 2,000 boundary + 2,000 initial; fixed pseudorandom set"
+C01,Loss and reference usage,PDE + soft BC + soft IC; FEM values excluded from loss
+C01,Optimizer / schedule,"Adam schedule 100,001 entries incl. epoch 0; LR 1 × 10^(-3), exp. decay 0.9999; no L-BFGS"
+C01,Hardware / timing,NVIDIA GeForce GTX 1070 Ti
+C02,Experiment type,Original training run
+C02,Model / workload,3D cube specialist
+C02,Input → output,"4 → 4 (N_(θ), p_(x), p_(y), p_(z))"
+C02,Architecture,6 × 256
+C02,Total / active parameters,"331,293 / 331,293"
+C02,Activation,"First layer sine; five adaptive mixtures (sin, tanh, GELU, SiLU, softplus)"
+C02,Precision,FP64
+C02,Sampling / data,"30,000 interior; 8,000 analytical anchors; hard BC/IC; 6,000 validation; 20,000 test"
+C02,Loss and reference usage,Four mixed residuals + weighted relative analytical-anchor loss; hard BC/IC by representation
+C02,Optimizer / schedule,"9 × 2,000 = 18,000 recorded Adam schedule; LR 1 × 10^(-3) cosine per window; L-BFGS cap 6,000, history 50, strong Wolfe"
+C02,Hardware / timing,"GTX 1060 3 GB; 3,895.25 s; timer begins after setup and includes validation, final metrics, and time-resolved evaluation."
+C03,Experiment type,Original training run
+C03,Model / workload,3D cylinder specialist
+C03,Input → output,4 → 4
+C03,Architecture,5 × 128
+C03,Total / active parameters,"67,224 / 67,224 (architecture-derived)"
+C03,Activation,"First layer sine; four adaptive mixtures (sin, tanh, GELU, SiLU, softplus basis)"
+C03,Precision,FP64
+C03,Sampling / data,"8,000 interior + 8,000 analytic anchors + 5,000 boundary + 5,000 initial; resample 500; early-time half squared"
+C03,Loss and reference usage,Four mixed residuals + analytical-anchor term; soft BC/IC penalties; causal PDE weighting; relative anchor
+C03,Optimizer / schedule,"11 expanding windows × 800 Adam updates; LR 1 × 10^(-3) cosine per window; L-BFGS cap 5,000, history 50, strong Wolfe"
+C03,Hardware / timing,"GTX 1060 3 GB; 11,241 s recorded elapsed time; timer excludes initial setup and includes validation/final metrics/time evaluation"
+C04,Experiment type,Original training run
+C04,Model / workload,3D sphere specialist
+C04,Input → output,4 → 4
+C04,Architecture,5 × 128
+C04,Total / active parameters,"67,224 / 67,224 (architecture-derived)"
+C04,Activation,"First layer sine; four adaptive mixtures (sin, tanh, GELU, SiLU, softplus basis)"
+C04,Precision,FP64
+C04,Sampling / data,"8,000 interior + 8,000 analytic anchors + 5,000 boundary + 5,000 initial; resample 500; early-time half squared"
+C04,Loss and reference usage,Four mixed residuals + analytical-anchor term; soft BC/IC penalties; causal PDE weighting; relative anchor
+C04,Optimizer / schedule,"12 expanding windows × 1,000 Adam updates; LR 1 × 10^(-3) cosine per window; L-BFGS cap 7,000, history 50, strong Wolfe"
+C04,Hardware / timing,"GTX 1060 3 GB; 11,195 s recorded elapsed time; same timer boundary as cylinder"
+C05,Experiment type,Initial unified-model configuration
+C05,Model / workload,Diagnostic unified baseline
+C05,Input → output,8 → 4
+C05,Architecture,5 × 32 (depth setting 4)
+C05,Total / active parameters,"4,680 / 4,680"
+C05,Activation,First sine; four nine-function adaptive mixtures
+C05,Precision,FP64
+C05,Sampling / data,"15,000 accepted spatial points per representative domain, seed 777; independent time seed 1"
+C05,Loss and reference usage,t·w·N; raw ∇w; no spectral factors/descriptors; mixed residual formulation
+C05,Hardware / timing,Evaluation: GTX 1060 3 GB
+C05,Interpretation,Diagnostic evaluation on three representative domains.
+C06,Experiment type,Intermediate unified-model configuration
+C06,Model / workload,Spectral amplitude and rise
+C06,Input → output,8 → 4
+C06,Architecture,6 × 128
+C06,Total / active parameters,"84,273 / 84,273"
+C06,Activation,First sine; five original nine-function mixtures
+C06,Precision,FP64
+C06,Sampling / data,"Seven familiar and five radius-transfer cases, 15,000 and 8,000 points/domain; spatial seed 777, time seed 77"
+C06,Loss and reference usage,Spectral amplitude/rise; raw ∇w; no descriptors
+C06,Hardware / timing,Evaluation: GTX 1060
+C06,Interpretation,Network capacity and solution representation differ from the diagnostic baseline.
+C07,Experiment type,Intermediate unified-model configuration
+C07,Model / workload,Spectral representation with profile refinement
+C07,Input → output,11 → 4
+C07,Architecture,6 × 128
+C07,Total / active parameters,"84,657 / 84,632"
+C07,Activation,First sine; five four-function mixtures; 25 inactive logits
+C07,Precision,FP64
+C07,Sampling / data,Same seven familiar and five radius-transfer evaluation cases as C06
+C07,Loss and reference usage,Spectral rise; descriptors; raw ∇w
+C07,Hardware / timing,Evaluation: GTX 1060
+C07,Interpretation,Descriptor and activation modifications are combined; no isolated contrast.
+C08,Experiment type,Original final unified checkpoint
+C08,Model / workload,Unified spectral + geometry-conditioned model
+C08,Input → output,11 → 4
+C08,Architecture,6 × 128
+C08,Total / active parameters,"84,657 / 84,632"
+C08,Activation,"First sine; five four-function mixtures (sin, cos, tanh, GELU); 25 inactive logits"
+C08,Precision,FP64
+C08,Sampling / data,"2,500/domain × 7; half-time squaring; resample 250; validation 4,000/domain; test 15,000/domain; transfer 8,000/domain"
+C08,Loss and reference usage,Four equal mixed residual MSEs/domain; no reference loss; hard BC/IC; analytic refs for validation/checkpoint selection and test
+C08,Optimizer / schedule,"Adam 2,000, LR 1.6 × 10^(-3) cosine; L-BFGS up to 30 × 300, history 100, strong Wolfe, tol 1 × 10^(-16); selected checkpoint at +8,700"
+C08,Hardware / timing,"GTX 1060 3 GB; 16,891 s at nominal +9,000 before reload/test; includes validation/checkpoint selection"
+C08,Interpretation,Original run time is not directly comparable with matched benchmark timings
+C09,Experiment type,Additional full-budget repetitions
+C09,Model / workload,Three independent repeats of C08
+C09,Input → output,11 → 4
+C09,Architecture,6 × 128
+C09,Total / active parameters,"84,657 / 84,632"
+C09,Activation,"First sine; five four-function mixtures; nine stored logits, first four in forward softmax; deterministic parameter-storage adjustment"
+C09,Precision,FP64
+C09,Sampling / data,"2,500/domain ×7; resample 250; 4,000 validation/domain; 15,000 test/domain; 8,000 per five radius transfers plus short cylinder; fixed eval clouds"
+C09,Loss and reference usage,Same four residuals/domain; no reference loss; references used only for validation/checkpoint selection and test
+C09,Optimizer / schedule,"Adam 2,000, LR 1.6 × 10^(-3) cosine; up to 30 × 300 L-BFGS, history 100, strong Wolfe; patience 6, min gain 1 × 10^(-4)"
+C09,Hardware / timing,"RTX 3070 8 GiB; Windows 10; per-run timer includes initialization/training/validation/checkpoint reload/final test, excludes precomputed data/reference setup"
+C09,Interpretation,Three seeds 42/137/2026; CUDA deterministic algorithms disabled
+C10,Experiment type,Matched cube benchmark A
+C10,Model / workload,Second-order automatic differentiation
+C10,Input → output,11 → 1
+C10,Architecture,6 × 128
+C10,Total / active parameters,"84,270 / 84,245"
+C10,Activation,First sine; five four-function mixtures; matched hidden weights/readout
+C10,Precision,FP64
+C10,Sampling / data,"2,500 collocation; 300 Adam updates; resample every 250; fixed 15,000-point test"
+C10,Loss and reference usage,Scalar heat residual; analytic reference excluded from loss
+C10,Optimizer / schedule,"Adam 300, LR 1.6 × 10^(-3) cosine; no L-BFGS"
+C10,Hardware / timing,RTX 3070 8 GiB; 300-step optimizer loop timed separately from setup/test
+C10,Interpretation,"Short-budget benchmark, not full training"
+C11,Experiment type,Matched cube benchmark B
+C11,Model / workload,Mixed first-order automatic differentiation
+C11,Input → output,11 → 4
+C11,Architecture,6 × 128
+C11,Total / active parameters,"84,657 / 84,632"
+C11,Activation,First sine; five four-function mixtures
+C11,Precision,FP64
+C11,Sampling / data,Same as C10; same paired seed samples
+C11,Loss and reference usage,Three compatibility residuals + PDE residual; analytic reference excluded from loss
+C11,Optimizer / schedule,"Adam 300, LR 1.6 × 10^(-3) cosine; no L-BFGS"
+C11,Hardware / timing,RTX 3070 8 GiB; microbench + 300-step optimizer-loop + device-resident inference
+C11,Interpretation,A/B differ in both residual formulation and output structure
+C12,Experiment type,Matched cube benchmark C
+C12,Model / workload,Mixed central finite differences
+C12,Input → output,11 → 4
+C12,Architecture,6 × 128
+C12,Total / active parameters,"84,657 / 84,632"
+C12,Activation,First sine; five four-function mixtures
+C12,Precision,FP64
+C12,Sampling / data,Same as C10; same paired seed samples; h = 10^(-4)
+C12,Loss and reference usage,"Same mixed residuals as B; central stencil uses base plus ± offsets in x,y,z,t; analytic reference excluded from loss"
+C12,Optimizer / schedule,"Adam 300, LR 1.6 × 10^(-3) cosine; no L-BFGS"
+C12,Hardware / timing,RTX 3070 8 GiB; same timing and memory boundaries as A/B
+C12,Interpretation,B/C differ only in the derivative evaluation method within the mixed formulation
+C13,Experiment type,Reduced-budget four-arm comparison
+C13,Model / workload,Plain / amplitude / spectral / coordinates
+C13,Input → output,11 → 4
+C13,Architecture,6 × 128
+C13,Total / active parameters,"84,632 / 84,632 (architecture-derived)"
+C13,Activation,First sine; five four-function mixtures; four stored logits per mixture layer (unpadded)
+C13,Precision,FP64
+C13,Sampling / data,"384/domain; resample75; 4,000 val /15,000 test per familiar domain; 8,000 per five transfers; independent seeds 321009/777077/777078"
+C13,Loss and reference usage,"Same four mixed residuals and geometry features; reference temperatures excluded from objective, used for validation/checkpoint selection and evaluation"
+C13,Optimizer / schedule,"Adam 300, LR 1.6 × 10^(-3) cosine; 4 × 25 L-BFGS calls, all attempted; no patience stop"
+C13,Hardware / timing,RTX 3070 8 GiB; training/validation/test separately logged
+C13,Interpretation,Paired seeds 42/137/2026; reduced budget
+C14,Experiment type,Additional fully scaled extension
+C14,Model / workload,Fully scaled E1-D variant
+C14,Input → output,11 → 4
+C14,Architecture,6 × 128
+C14,Total / active parameters,"84,632 / 84,632 (architecture-derived)"
+C14,Activation,Same four-function model family; four stored logits per mixture layer (unpadded)
+C14,Precision,FP64
+C14,Sampling / data,"384/domain; resample 75; 4,000 validation/domain; 15,000 test/domain; 8,000 transfer/domain"
+C14,Loss and reference usage,Fully scaled field and residual formulation; effective residual scaling also changes
+C14,Optimizer / schedule,Adam 300; 4 × 25 L-BFGS calls; seeds 42/137/2026
+C14,Hardware / timing,RTX 3070 8 GiB; exact primary run timing is not used as a matched single-factor contrast
+C14,Interpretation,Not one of the four primary arms; does not isolate one normalization operation
+C15,Experiment type,Frozen-model geometry transfer
+C15,Model / workload,Right triangular prism
+C15,Input → output,11 → 4
+C15,Architecture,6 × 128
+C15,Total / active parameters,"84,657 / 84,632"
+C15,Activation,Original four-function final model
+C15,Precision,FP64
+C15,Sampling / data,"8,000 prism points; seed 4,773,757; descriptor MC 300,000 points, seed 0"
+C15,Loss and reference usage,No training loss; frozen checkpoints evaluated against independent series reference
+C15,Optimizer / schedule,No optimizer; no retraining or fine-tuning
+C15,Hardware / timing,CPU numerical verification; timing not used
+C15,Interpretation,Four checkpoints; no geometry adaptation
+C16,Experiment type,Frozen-model CPU solver comparison
+C16,Model / workload,Unit cube PINN vs 7-point FD
+C16,Input → output,11 → 4 for PINN; FD grid solver
+C16,Architecture,PINN 6 × 128
+C16,Total / active parameters,"84,657 / 84,632 for PINN"
+C16,Activation,Original four-function final model
+C16,Precision,FP64; one CPU thread
+C16,Sampling / data,"15,000 common points; 1,500 at each of ten times; seed 4807"
+C16,Loss and reference usage,No training; analytical Fourier reference odd index cutoff 81 per coordinate
+C16,Optimizer / schedule,No optimizer; frozen PINN
+C16,Hardware / timing,"Linux 6.18.64 x86_64 (glibc 2.41); Python 3.12.16, PyTorch 2.16.0+cpu, SciPy 1.17.0, NumPy 2.3.5; 2 warm-ups +15 randomized blocks; batch 2,000; FD N=24,32,40,48,50,52,64"
+C16,Interpretation,One cube workload and implementation; no universal comparison
+C17,Experiment type,Short-budget component diagnostics
+C17,Model / workload,Instrumented cube A/B/C residual histories
+C17,Input → output,A: 11→1; B/C: 11→4
+C17,Architecture,6 × 128
+C17,Total / active parameters,"A 84,270/84,245; B/C 84,657/84,632"
+C17,Activation,Same matched activation family
+C17,Precision,FP64 CPU; one thread
+C17,Sampling / data,"2,500 points; 300 updates; resample 250; 1,000 validation seed 1701 every 10 updates; 15,000 test seed 777"
+C17,Loss and reference usage,Component-wise pre-update losses; A one PDE component; B/C four mixed components
+C17,Optimizer / schedule,Adam 300; no L-BFGS
+C17,Hardware / timing,CPU numerical verification; not GPU timing benchmark
+C17,Interpretation,Short-budget independent diagnostics; not full-budget unified histories

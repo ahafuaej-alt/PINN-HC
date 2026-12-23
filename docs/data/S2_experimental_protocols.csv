@@ -1,0 +1,81 @@
+﻿record,field,value
+P01,Protocol,Full-budget unified repeats
+P01,Design / seeds,"Three independent runs; seeds 42, 137 and 2026; PyTorch and NumPy seeds paired within each run. Nine stored activation logits per mixture layer, with the first four used in the forward softmax."
+P01,Training sample,"2,500/domain ×7; resample 250; half-time squared; fresh batch before L-BFGS"
+P01,Validation / test,"4,000 validation per familiar (321 spatial/9 time); 15,000 familiar test; 8,000 per five radius transfers plus short cylinder (777 spatial/77 time); explicit short cylinder mask; fixed across runs"
+P01,Optimizer,"Adam 2,000, 1.6 × 10^(-3) cosine; L-BFGS ≤30×300, history100, strong Wolfe, tolerances 1 × 10^(-16); fresh fixed L-BFGS cloud; patience6, minimum improvement 1 × 10^(-4) fraction"
+P01,Reference use,No reference in loss; truncated analytical series used for validation/checkpoint selection and test
+P01,Timing / hardware,RTX3070; per-run timer includes model initialization through final test; data/reference preparation outside
+P01,Interpretation,Aggregate objective and reference-validation histories; component histories are presented separately for the short-budget cube diagnostics (P06).
+P02,Protocol,Matched cube AD/AD/FD benchmark
+P02,Design / seeds,"A second-order AD (1 output); B mixed first-order AD (4 outputs); C mixed FD (4 outputs); paired seeds 42,137,2026"
+P02,Training sample,"2,500; 300 Adam; resample250; half-time squared"
+P02,Validation / test,"15,000 fixed cube test points seed777; reference analytic cube series"
+P02,Optimizer,"Adam300, LR 1.6 × 10^(-3) cosine; no L-BFGS"
+P02,Reference use,No reference in objective; used for test only
+P02,Timing / hardware,RTX3070; microbench 10 warmups+30 repeats; synchronize before/after; separate 300-step optimizer timer; inference 10+30; memory PyTorch allocator only
+P02,Interpretation,"At 8,000 profiling points, A ran out of CUDA memory for seeds 137 and 2026 in two modes (residual plus backpropagation and Adam step): four failed profiling observations, not failed 300-update training runs. Failed observations are excluded from timing summaries."
+P03,Protocol,Four-arm reduced-budget representation comparison
+P03,Design / seeds,Four arms plain/amplitude/spectral/coordinates; 3 paired seeds; same initial tensors and collocation batches
+P03,Training sample,384/domain; resample75; 300 Adam; 4 L-BFGS blocks ×25
+P03,Validation / test,"4,000 val /15,000 test per seven familiar domains; 8,000 per five radius transfers; streams 321009/777077/777078; separate from P01; fixed across arms/seeds"
+P03,Optimizer,"Adam300, LR 1.6 × 10^(-3) cosine; 4×25 L-BFGS, history100, strong Wolfe, tolerance 1 × 10^(-16); fresh fixed cloud; minimum improvement 1 × 10^(-4) fraction; no patience"
+P03,Reference use,"Reference used for validation selection and evaluation, not optimizer objective"
+P03,Timing / hardware,RTX3070; all arms same schedule/budget
+P03,Interpretation,Reduced budget; coordinate arm changes space and time channels together; no time-only contrast
+P04,Protocol,Fully scaled E1-D extension
+P04,Design / seeds,"Separate fully scaled arm paired with the spectral-rise arm of P03; same three seeds, initial tensors and collocation batches"
+P04,Training sample,384/domain; resample75; 300 Adam; 4×25 L-BFGS
+P04,Validation / test,"Validation 4,000/domain; test 15,000/domain; radius transfer 8,000/domain; same evaluation samples as P03"
+P04,Optimizer,Same short schedule
+P04,Reference use,"Reference used for selection/evaluation, not optimizer objective"
+P04,Timing / hardware,"RTX3070, FP64, one thread"
+P04,Interpretation,Changes field and residual scaling; not a single-factor ablation
+P05,Protocol,Full-budget convergence monitoring
+P05,Design / seeds,Three full-budget repetitions (P01); aggregate histories every 250 Adam updates and after each L-BFGS block
+P05,Training sample,As P01
+P05,Validation / test,Validation mean over seven domains; test remains independent
+P05,Optimizer,As P01
+P05,Reference use,Reference-based validation; aggregate loss only
+P05,Timing / hardware,RTX3070
+P05,Interpretation,Aggregate objective and validation error only; component curves refer to P06.
+P06,Protocol,Short-budget component histories
+P06,Design / seeds,"Separate CPU diagnostics for A/B/C, seed42; 300 Adam updates"
+P06,Training sample,"2,500 points; resample250; pre-update loss components; gradient accumulation in blocks 500 (A), 1,250 (B/C)"
+P06,Validation / test,"1,000 val seed1701 every10 updates including terminal 300; 15,000 test seed777; no checkpoint selection"
+P06,Optimizer,Adam300; no L-BFGS
+P06,Reference use,Reference used only for validation/test
+P06,Timing / hardware,CPU one thread
+P06,Interpretation,B/C four components; A one PDE component; not full-budget or same run as GPU benchmark
+P07,Protocol,Unseen triangular-prism test
+P07,Design / seeds,Frozen original checkpoint plus 3 full-budget repeated checkpoints; no adaptation
+P07,Evaluation sample,"8,000 prism points seed4773757; descriptors estimated from 300,000 bounding-box points seed0"
+P07,Validation / test,"8,000 common prism points; cutoff indices 24/48/72; FD 24/48/96 intervals at first 512 positions at t=.001,.01,.1,1"
+P07,Optimizer,No optimizer
+P07,Reference use,Reference only for evaluation; no loss
+P07,Timing / hardware,CPU numerical verification
+P07,Interpretation,Series cutoffs24/48/72; independent DST-FD grids24/48/96; no retraining
+P08,Protocol,Conventional CPU solver comparison
+P08,Design / seeds,Frozen unified PINN vs seven-point spatial finite-difference discretization
+P08,Evaluation sample,"15,000 common points; 1,500 at each t=0.1,…,1.0; seed4807"
+P08,Validation / test,"Fourier odd-index cutoff 81 per axis, comparison 41; FP64, batch 2,000; common points"
+P08,Optimizer,No optimizer
+P08,Reference use,Reference only for evaluation
+P08,Timing / hardware,"Linux 6.18.64 x86_64 (glibc 2.41); Python 3.12.16, PyTorch 2.16.0+cpu, SciPy 1.17.0, NumPy 2.3.5, one thread; 2 warmups +15 randomized measured blocks"
+P08,Interpretation,FD uses exact time integration of semi-discrete modes; interpolation to common points; one workload only
+P09,Protocol,Physical-domain membership
+P09,Design / seeds,Explicit geometric masks for all test/evaluation samples
+P09,Evaluation sample,Cylinder radial and axial inequalities; sphere radial; cube box; prism y<x and axial bounds
+P09,Validation / test,Apply masks before computing relative L_(2)
+P09,Optimizer,N/A
+P09,Reference use,Reference values only on valid physical sample
+P09,Timing / hardware,CPU numerical verification and all evaluation pipelines
+P09,Interpretation,w>0 alone is invalid for reduced-height cylinder; FD stencil centres and shifted neighbors are distinct
+P10,Protocol,Reference-solution verification
+P10,Design / seeds,2D FEM export; 3D analytical series; independent FD checks
+P10,Evaluation sample,2D: 983 spatial×21 time; cube Fourier N=41 odd indices; cylinder 24 Bessel×16 odd axial; sphere 150 radial sine
+P10,Validation / test,Cube cutoff41→83; cylinder24×16→48×32; sphere150→300; prism cutoffs24/48/72; CPU cutoff41→81; 2D 81→161. Refinement is not a rigorous bound.
+P10,Optimizer,No optimizer for verification runs
+P10,Reference use,2D FEM not in loss; specialist 3D anchor data in loss; unified-model and reduced-budget references excluded from loss
+P10,Timing / hardware,CPU numerical verification
+P10,Interpretation,Fixed-parameter derivative agreement does not establish sensitivity of trained solutions to the finite-difference step.
