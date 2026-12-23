@@ -1,0 +1,5 @@
+# Source provenance
+
+The repository retains scientific programs, saved observations, trained model weights and numerical data accompanying the study. Source records from earlier experiments are distinguished from the final manuscript and its current figure and table numbering. See [the final result-to-source map](reproducibility/RESULTS_MAP.csv), [the historical map](MAPPING.md), and [release scope](docs/RELEASE_SCOPE.md).
+
+Earlier source copies contained historical manuscript titles and local machine paths. Citation and licensing metadata were standardized and local paths were removed from three logs without changing numerical observations or model weights. Release v1.1.1 uses descriptive scientific directory names and updated references; historical source descriptions were clarified. The original metadata comparison remains available in the unchanged [v1.1.0 release](https://github.com/ahafuaej-alt/PINN-HC/tree/v1.1.0). See [MANIFEST.tsv](MANIFEST.tsv) for current file hashes and [SOURCE_SHA256.tsv](reproducibility/SOURCE_SHA256.tsv) for original and distributed hashes of the additional experiment records. Original source archives are retained separately.

@@ -89,6 +89,6 @@ Figure scripts are in `figures/`. The corresponding executed notebook outputs ar
 
 The publication series are indexed in `figures/data/manuscript_figures_04_09.json`. Figures 4, 5, 6, 7 and 9 use digitized manuscript curves. Figure 8 uses the recorded values 5.62% and 1.56% from the A6 notebook cell. Run `figures/rebuild_figures_en.py` for the manuscript panels.
 
-## Editorial evidence
+## Historical scientific source records
 
-See `verification/editorial_evidence/` and `verification/editorial_followup/` for the source evidence and follow-up checks. The notebook in `verification/colab/` contains the manuscript-matching images for Figures 4–9. Its numerical data identify which values were transcribed from saved output and which were digitized from images. The adjacent Markdown file records the Colab cells and their saved metrics.
+See `verification/source_records/` and `verification/numerical_reference_checks/` for the scientific source records and numerical reference checks. The notebook in `verification/colab/` contains the manuscript-matching images for Figures 4–9. Its numerical data identify which values were transcribed from saved output and which were digitized from images. The adjacent Markdown file records the Colab cells and their saved metrics.

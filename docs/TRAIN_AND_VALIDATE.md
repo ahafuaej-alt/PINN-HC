@@ -20,14 +20,14 @@ python -m release_solver.train --smoke --device cpu --out out/smoke
 python -m release_solver.train --device auto --out out/new_family_run
 ```
 
-The smoke configuration is a functional check only. The full command uses the recorded nominal settings: 2,000 Adam iterations, 2,500 points per domain, resampling every 250 steps, LR 0.0016, cosine decay, up to 30 chunks of at most 300 L-BFGS iterations, history 100, strong Wolfe search, tolerances 10⁻¹⁶, patience 6, minimum validation improvement 10⁻⁴. Actual internal L-BFGS steps need not equal nominal caps. New training saves to a new directory. No full new training has been performed for this release candidate.
+The smoke configuration is a functional check only. The full command uses the recorded nominal settings: 2,000 Adam iterations, 2,500 points per domain, resampling every 250 steps, LR 0.0016, cosine decay, up to 30 chunks of at most 300 L-BFGS iterations, history 100, strong Wolfe search, tolerances 10⁻¹⁶, patience 6, minimum validation improvement 10⁻⁴. Actual internal L-BFGS steps need not equal nominal caps. New training saves to a new directory. The smoke test of this supported workflow is distinct from the three completed full-budget repetitions documented in [the reproducibility materials](../reproducibility/README.md).
 
 ## Historical scripts
 
-The files in `experiments/`, `src/`, and `verification/editorial_evidence/` preserve older workflows and may have differing defaults or known defects. Do not treat those defaults as the recorded historical protocol. Consult the configuration CSV and release-scope note. For independent numerical reference checks:
+The files in `experiments/`, `src/`, and `verification/source_records/` preserve older workflows and may have differing defaults or known defects. Do not treat those defaults as the recorded historical protocol. Consult the configuration CSV and release-scope note. For independent numerical reference checks:
 
 ```bash
-python verification/editorial_followup/check_numerical_references.py --supplement . --out out/reference_fd_checks.json
+python verification/numerical_reference_checks/check_numerical_references.py --supplement . --out out/reference_fd_checks.json
 ```
 
-The original cube and curved-domain notebooks, metrics and images are retained. The corrected sphere reference utility is in `release_solver/references.py`; original specialist notebooks are not rewritten. Additional QA is required before using older experimental workflows as current general-purpose solvers.
+The original cube and curved-domain notebooks, metrics and images are retained. The corrected sphere reference utility is in `release_solver/references.py`; original specialist notebooks are not rewritten. Older experimental workflows are retained as scientific records and are not established as general-purpose solvers.

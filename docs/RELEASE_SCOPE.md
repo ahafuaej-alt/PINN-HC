@@ -18,4 +18,4 @@ The 91 precomputed slices (13 domains × 7 times), modal coefficients, center cu
 
 ## Archival metadata
 
-Historical source headers are normalized to the unpublished manuscript title, and personal machine paths in three logs are removed. Numerical outputs and model weights are retained. The original source archive is preserved separately.
+Historical source headers identify the earlier working title where applicable. Local machine paths in three logs were removed. Numerical outputs and model weights are retained. See [source provenance](../SOURCE_PROVENANCE.md) for the release history.

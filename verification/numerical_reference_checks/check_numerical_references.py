@@ -29,7 +29,7 @@ import torch
 from scipy.special import j0, j1, jn_zeros
 
 parser = argparse.ArgumentParser()
-parser.add_argument("--supplement", type=Path, required=True, help="Extracted S1–S5 archive root")
+parser.add_argument("--supplement", type=Path, required=True, help="Repository root containing the deposited notebook, cube source and checkpoint")
 parser.add_argument("--out", type=Path, default=Path("new_convergence_and_fd_check.json"))
 args = parser.parse_args()
 nb = json.loads((args.supplement / "experiments/notebooks/cylinder_sphere_executed.ipynb").read_bytes())

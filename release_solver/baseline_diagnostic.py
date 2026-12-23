@@ -12,7 +12,7 @@ class BaselineNet(Net):
         a=torch.softmax(self.w[k],0)
         return (a[0]*torch.sin(z)+a[1]*torch.cos(z)+a[2]*torch.tanh(z)+a[3]*torch.sigmoid(z)+a[4]*F.gelu(z)+a[5]*F.silu(z)+a[6]*F.mish(z)+a[7]*F.softplus(z)+a[8]*F.elu(z))
 def main():
-    p=argparse.ArgumentParser(description=__doc__);p.add_argument('--out',type=Path,required=True);p.add_argument('--checkpoint',type=Path,default=ROOT/'verification/editorial_evidence/AQ13/weights/e4_unified_ss.pt');a=p.parse_args();torch.set_num_threads(4)
+    p=argparse.ArgumentParser(description=__doc__);p.add_argument('--out',type=Path,required=True);p.add_argument('--checkpoint',type=Path,default=ROOT/'verification/source_records/spectral_representation/weights/e4_unified_ss.pt');a=p.parse_args();torch.set_num_threads(4)
     net=BaselineNet(8,width=32,depth=4);net.load_state_dict(torch.load(a.checkpoint,weights_only=True,map_location='cpu'));net.eval();rows=[]
     for g in TRAIN:
         P=cloud_with_time(g,15000,777,1); X=tt(P);w=g.w(X)

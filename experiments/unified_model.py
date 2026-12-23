@@ -25,7 +25,7 @@
 
 """All experiments of the paper in one file.
 
-Belkin, Alhaj Hasan, Koroleva, "Scaling PINN for Transient Heat Conduction" (unpublished manuscript).
+Belkin, Alhaj Hasan, Koroleva, "Scaling PINN for Transient Heat Conduction" (historical working title; see CITATION.cff for the final manuscript title).
 
 Assembled from notebooks/unified_model.ipynb and the spectral-model script,
 now Section 7 of this file, which gives the 0.19% result. The code is

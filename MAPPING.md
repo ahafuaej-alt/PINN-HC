@@ -13,17 +13,17 @@ Original archive filenames are retained and may use older numbering. The earlier
 | 7 | `weights/e4_unified_spectral_gwn.pt`, `release_solver/evaluate.py`, `results/release_family_evaluation.json` | Fixed checkpoint reevaluated |
 | 8 | `verification/recompute_table8.py`, `results/table8_eigenvalues.json`; printed 24³/44³/64³ values in website table | 44³ recorded computation; 24³/64³ manuscript values; ellipsoid no independent reference |
 
-| Figure | Current artwork | Evidence category | Historical source match (if byte-identical) |
+| Historical figure | Historical gallery artwork | Evidence category | Historical source match (if byte-identical) |
 |---|---|---|---|
 | 1 | [`assets/figures/figure-01.png`](docs/assets/figures/figure-01.png) | Analytical setup | figures/out/figure01.png |
 | 2 | [`assets/figures/figure-02.png`](docs/assets/figures/figure-02.png) | Schematic | figures/out/figure02.png |
 | 3 | [`assets/figures/figure-03.png`](docs/assets/figures/figure-03.png) | Analytical operation-count estimate, not timing | figures/out/figure03.png |
-| 4 | [`assets/figures/figure-04.png`](docs/assets/figures/figure-04.png) | Historical image; digitized values, no matched-budget claim | verification/editorial_evidence/AQ08_AQ25/manuscript_figures/figure04.png |
-| 5 | [`assets/figures/figure-05.png`](docs/assets/figures/figure-05.png) | Historical image; digitized values | verification/editorial_evidence/AQ08_AQ25/manuscript_figures/figure05.png |
-| 6 | [`assets/figures/figure-06.png`](docs/assets/figures/figure-06.png) | Historical image; digitized values | verification/editorial_evidence/AQ08_AQ25/manuscript_figures/figure06.png |
-| 7 | [`assets/figures/figure-07.png`](docs/assets/figures/figure-07.png) | Historical image; digitized values | verification/editorial_evidence/AQ08_AQ25/manuscript_figures/figure07.png |
-| 8 | [`assets/figures/figure-08.png`](docs/assets/figures/figure-08.png) | Recorded run, independent initializations and unequal budgets | verification/editorial_evidence/AQ08_AQ25/manuscript_figures/figure08.png |
-| 9 | [`assets/figures/figure-09.png`](docs/assets/figures/figure-09.png) | Historical image; digitized values, no matched-budget claim | verification/editorial_evidence/AQ08_AQ25/manuscript_figures/figure09.png |
+| 4 | [`assets/figures/figure-04.png`](docs/assets/figures/figure-04.png) | Historical image; digitized values, no matched-budget claim | verification/source_records/ablation_comparisons/manuscript_figures/figure04.png |
+| 5 | [`assets/figures/figure-05.png`](docs/assets/figures/figure-05.png) | Historical image; digitized values | verification/source_records/ablation_comparisons/manuscript_figures/figure05.png |
+| 6 | [`assets/figures/figure-06.png`](docs/assets/figures/figure-06.png) | Historical image; digitized values | verification/source_records/ablation_comparisons/manuscript_figures/figure06.png |
+| 7 | [`assets/figures/figure-07.png`](docs/assets/figures/figure-07.png) | Historical image; digitized values | verification/source_records/ablation_comparisons/manuscript_figures/figure07.png |
+| 8 | [`assets/figures/figure-08.png`](docs/assets/figures/figure-08.png) | Recorded run, independent initializations and unequal budgets | verification/source_records/ablation_comparisons/manuscript_figures/figure08.png |
+| 9 | [`assets/figures/figure-09.png`](docs/assets/figures/figure-09.png) | Historical image; digitized values, no matched-budget claim | verification/source_records/ablation_comparisons/manuscript_figures/figure09.png |
 | 10 | [`assets/figures/figure-10.png`](docs/assets/figures/figure-10.png) | Analytical setup | figures/out/figure10.png |
 | 11 | [`assets/figures/figure-11.png`](docs/assets/figures/figure-11.png) | Schematic; raw scalar output Nθ | Updated artwork / distinct byte encoding; see crosswalk |
 | 12 | [`assets/figures/figure-12.png`](docs/assets/figures/figure-12.png) | Illustrative sampling, not actual training sample | figures/out/figure12.png |
@@ -44,4 +44,4 @@ Original archive filenames are retained and may use older numbering. The earlier
 
 Machine-readable crosswalk: `docs/data/figure_crosswalk.json`. Historical mappings and source numbering: `historical_metadata/`.
 
-Supplementary calculations: `release_solver/baseline_diagnostic.py`, `release_solver/build_companion_data.py`, `verification/editorial_followup/check_numerical_references.py`. Results: `docs/data/`, `results/release_baseline_diagnostics.json`, `verification/release_checks/`.
+Supplementary calculations: `release_solver/baseline_diagnostic.py`, `release_solver/build_companion_data.py`, `verification/numerical_reference_checks/check_numerical_references.py`. Results: `docs/data/`, `results/release_baseline_diagnostics.json`, `verification/release_checks/`.

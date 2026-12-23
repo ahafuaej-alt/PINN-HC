@@ -1,4 +1,6 @@
-# Verification of reported results
+# Historical verification of reported results
+
+Table and figure numbers below follow the earlier manuscript numbering; see the [final result-to-source map](../../../reproducibility/RESULTS_MAP.csv) for the current labels.
 
 | Result | Verification |
 |---|---|

@@ -1,6 +1,6 @@
 # Historical Colab outputs for the ablation experiments
 
-Source: [pinn3d_confirm.ipynb, Google Colab](https://colab.research.google.com/drive/1ooJsmSF3vWGprg_II-LIryYiaojHJDOI), saved 1 July 2026. The table transcribes the saved cell outputs. Relative L2 values in this table are fractions.
+Source: archived Colab notebook `pinn3d_confirm.ipynb`, saved 1 July 2026. The table transcribes the saved cell outputs. The related deposited [notebook and recovered plot data](figures_04_09_original_results.ipynb) are available locally; these are not asserted to be an identical copy of that Colab notebook. Figure numbers in the table are historical. Relative L2 values are fractions.
 
 | Manuscript figure | Colab cell (zero-based) | Saved numerical output |
 | --- | --- | --- |
