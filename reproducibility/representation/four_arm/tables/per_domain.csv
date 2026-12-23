@@ -1,0 +1,145 @@
+seed,variant,split,domain,L2_percent
+42,plain,test,куб,19.74666216747279
+42,plain,test,цилиндр R=0.50,17.33183001199113
+42,plain,test,цилиндр R=0.40,19.528952651587606
+42,plain,test,цилиндр R=0.30,24.57145878493099
+42,plain,test,шар R=0.50,17.085116389232553
+42,plain,test,шар R=0.42,18.039732330342165
+42,plain,test,шар R=0.35,19.70135144885195
+42,plain,transfer,шар R=0.30,21.167521707688728
+42,plain,transfer,шар R=0.25,24.045013090356974
+42,plain,transfer,шар R=0.22,30.102016525621085
+42,plain,transfer,цилиндр R=0.25,33.54373447992714
+42,plain,transfer,цилиндр R=0.20,56.68865031374104
+42,amplitude,test,куб,20.215364040819217
+42,amplitude,test,цилиндр R=0.50,20.231635320194187
+42,amplitude,test,цилиндр R=0.40,23.660656532855377
+42,amplitude,test,цилиндр R=0.30,27.598599936986233
+42,amplitude,test,шар R=0.50,22.14350805714662
+42,amplitude,test,шар R=0.42,24.026514230303015
+42,amplitude,test,шар R=0.35,26.500922835890528
+42,amplitude,transfer,шар R=0.30,28.057043836272133
+42,amplitude,transfer,шар R=0.25,29.501228155885826
+42,amplitude,transfer,шар R=0.22,32.142873779731595
+42,amplitude,transfer,цилиндр R=0.25,29.9453020894556
+42,amplitude,transfer,цилиндр R=0.20,33.20580462604979
+42,spectral,test,куб,14.245312371928184
+42,spectral,test,цилиндр R=0.50,13.285184113635331
+42,spectral,test,цилиндр R=0.40,15.969704131296414
+42,spectral,test,цилиндр R=0.30,19.688216518992224
+42,spectral,test,шар R=0.50,13.011457222273236
+42,spectral,test,шар R=0.42,14.824447970909876
+42,spectral,test,шар R=0.35,17.045035833804924
+42,spectral,transfer,шар R=0.30,17.790627869802584
+42,spectral,transfer,шар R=0.25,17.5883571925836
+42,spectral,transfer,шар R=0.22,18.630455009055712
+42,spectral,transfer,цилиндр R=0.25,22.030071511632375
+42,spectral,transfer,цилиндр R=0.20,24.777333090293546
+42,coordinates,test,куб,10.763693550770807
+42,coordinates,test,цилиндр R=0.50,9.411003735566664
+42,coordinates,test,цилиндр R=0.40,11.568166007208111
+42,coordinates,test,цилиндр R=0.30,18.990558981355917
+42,coordinates,test,шар R=0.50,9.283894294596154
+42,coordinates,test,шар R=0.42,10.51589067694227
+42,coordinates,test,шар R=0.35,15.105570614260053
+42,coordinates,transfer,шар R=0.30,126.86362142864907
+42,coordinates,transfer,шар R=0.25,263.7451376022199
+42,coordinates,transfer,шар R=0.22,306.5319268252338
+42,coordinates,transfer,цилиндр R=0.25,129.31751913338303
+42,coordinates,transfer,цилиндр R=0.20,260.86617924406636
+137,plain,test,куб,22.095141456209877
+137,plain,test,цилиндр R=0.50,20.942158112566606
+137,plain,test,цилиндр R=0.40,23.81047309838998
+137,plain,test,цилиндр R=0.30,30.028320585133727
+137,plain,test,шар R=0.50,21.129618481215758
+137,plain,test,шар R=0.42,23.073727537049805
+137,plain,test,шар R=0.35,25.302869022151324
+137,plain,transfer,шар R=0.30,26.40074935243358
+137,plain,transfer,шар R=0.25,27.428851970116668
+137,plain,transfer,шар R=0.22,32.39700112060243
+137,plain,transfer,цилиндр R=0.25,36.508497263306694
+137,plain,transfer,цилиндр R=0.20,52.84360864166773
+137,amplitude,test,куб,22.303755186562345
+137,amplitude,test,цилиндр R=0.50,22.005066610004643
+137,amplitude,test,цилиндр R=0.40,25.932449123416955
+137,amplitude,test,цилиндр R=0.30,30.135773042024095
+137,amplitude,test,шар R=0.50,22.94649028257057
+137,amplitude,test,шар R=0.42,25.6566304742192
+137,amplitude,test,шар R=0.35,27.8491010842648
+137,amplitude,transfer,шар R=0.30,28.83335696016882
+137,amplitude,transfer,шар R=0.25,29.684829117288086
+137,amplitude,transfer,шар R=0.22,31.843272518152883
+137,amplitude,transfer,цилиндр R=0.25,32.17410173793224
+137,amplitude,transfer,цилиндр R=0.20,35.056366338799705
+137,spectral,test,куб,15.604568799173462
+137,spectral,test,цилиндр R=0.50,14.267313921533004
+137,spectral,test,цилиндр R=0.40,16.34670371655446
+137,spectral,test,цилиндр R=0.30,18.8443180880778
+137,spectral,test,шар R=0.50,14.71431759963088
+137,spectral,test,шар R=0.42,15.592806946529747
+137,spectral,test,шар R=0.35,17.06187843885388
+137,spectral,transfer,шар R=0.30,18.390029834490704
+137,spectral,transfer,шар R=0.25,19.608504852760525
+137,spectral,transfer,шар R=0.22,22.037785246104853
+137,spectral,transfer,цилиндр R=0.25,21.010512055577493
+137,spectral,transfer,цилиндр R=0.20,24.17409671009119
+137,coordinates,test,куб,14.132418819497788
+137,coordinates,test,цилиндр R=0.50,11.087688992800492
+137,coordinates,test,цилиндр R=0.40,12.870696623569733
+137,coordinates,test,цилиндр R=0.30,17.597944991170532
+137,coordinates,test,шар R=0.50,10.655957286615013
+137,coordinates,test,шар R=0.42,10.815004413988868
+137,coordinates,test,шар R=0.35,15.35398051040475
+137,coordinates,transfer,шар R=0.30,131.9106191450405
+137,coordinates,transfer,шар R=0.25,157.40382360893096
+137,coordinates,transfer,шар R=0.22,298.02634843228105
+137,coordinates,transfer,цилиндр R=0.25,102.5232349150678
+137,coordinates,transfer,цилиндр R=0.20,103.89225039591562
+2026,plain,test,куб,22.527574722983314
+2026,plain,test,цилиндр R=0.50,20.775733494768453
+2026,plain,test,цилиндр R=0.40,23.74589586268215
+2026,plain,test,цилиндр R=0.30,29.174387146544927
+2026,plain,test,шар R=0.50,20.930665308965864
+2026,plain,test,шар R=0.42,22.939848396433472
+2026,plain,test,шар R=0.35,25.552520535767815
+2026,plain,transfer,шар R=0.30,29.322293397781202
+2026,plain,transfer,шар R=0.25,38.8842400856387
+2026,plain,transfer,шар R=0.22,50.81432316316506
+2026,plain,transfer,цилиндр R=0.25,36.46465515085429
+2026,plain,transfer,цилиндр R=0.20,55.388517902383384
+2026,amplitude,test,куб,21.767010050181117
+2026,amplitude,test,цилиндр R=0.50,21.789874550390344
+2026,amplitude,test,цилиндр R=0.40,25.927444781076915
+2026,amplitude,test,цилиндр R=0.30,29.88707287697822
+2026,amplitude,test,шар R=0.50,23.334193665082463
+2026,amplitude,test,шар R=0.42,25.85591165187416
+2026,amplitude,test,шар R=0.35,27.775442452154874
+2026,amplitude,transfer,шар R=0.30,28.887903162772037
+2026,amplitude,transfer,шар R=0.25,30.149304293654776
+2026,amplitude,transfer,шар R=0.22,32.52458046138951
+2026,amplitude,transfer,цилиндр R=0.25,32.23285426958872
+2026,amplitude,transfer,цилиндр R=0.20,35.638114046303905
+2026,spectral,test,куб,14.854563289795692
+2026,spectral,test,цилиндр R=0.50,14.663189247975975
+2026,spectral,test,цилиндр R=0.40,16.379748817029373
+2026,spectral,test,цилиндр R=0.30,18.23348881840401
+2026,spectral,test,шар R=0.50,14.42930492481642
+2026,spectral,test,шар R=0.42,15.147710261082045
+2026,spectral,test,шар R=0.35,15.413734710298572
+2026,spectral,transfer,шар R=0.30,14.765807305039818
+2026,spectral,transfer,шар R=0.25,13.599606994147589
+2026,spectral,transfer,шар R=0.22,13.769122780199794
+2026,spectral,transfer,цилиндр R=0.25,20.067078404140908
+2026,spectral,transfer,цилиндр R=0.20,22.50194138011071
+2026,coordinates,test,куб,13.703213115724164
+2026,coordinates,test,цилиндр R=0.50,11.50941702804089
+2026,coordinates,test,цилиндр R=0.40,13.999382561888568
+2026,coordinates,test,цилиндр R=0.30,19.778230341091472
+2026,coordinates,test,шар R=0.50,11.928875677066085
+2026,coordinates,test,шар R=0.42,12.766197506036093
+2026,coordinates,test,шар R=0.35,16.823510417399888
+2026,coordinates,transfer,шар R=0.30,128.1556377518776
+2026,coordinates,transfer,шар R=0.25,223.26859642416164
+2026,coordinates,transfer,шар R=0.22,257.624621755275
+2026,coordinates,transfer,цилиндр R=0.25,102.41187748090539
+2026,coordinates,transfer,цилиндр R=0.20,189.58190797547954

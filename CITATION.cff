@@ -1,6 +1,6 @@
 cff-version: 1.2.0
-message: "If you use these computational materials, please cite this software and the associated unpublished manuscript when bibliographic details become available."
-title: "Scaling PINN for Transient Heat Conduction: From a 2D Model to a 3D Solver and a Unified Model for a Family of Domains"
+message: "If you use these computational materials, please cite this software and the associated manuscript when bibliographic details become available."
+title: "PINN-HC: A Spectrally Normalized and Geometry Conditioned PINN for Unified Modeling of 3D Transient Heat Conduction"
 type: software
 repository-code: "https://github.com/ahafuaej-alt/PINN-HC"
 license: MIT

@@ -1,0 +1,14 @@
+{
+  "max_BC_IC_absolute_by_domain": {
+    "куб": 0.0,
+    "цилиндр R=0.50": 0.0,
+    "шар R=0.35": 0.0
+  },
+  "physical_stencil_difference_max": 0.0,
+  "coordinate_channel_scale": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+  ]
+}

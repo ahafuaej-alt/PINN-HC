@@ -1,0 +1,26 @@
+Original run transcript excerpt, 2026-07-21.
+Launch parameters recovered from the original command:
+K1_TAU=0 K1_RISE=1 K1_DESC=1 K1_ACT4=1 K1_GWNORM=1
+K1_WIDTH=128 K1_DEPTH=5 K1_NCOL=2500 K1_ADAM=2000
+K1_LBFGS_CHUNK=300 K1_LBFGS_MAXCHUNKS=30 K1_PATIENCE=6 K1_LR=1.6e-3
+
+--- ОБУЧАЮЩИЕ ---
+  куб          rel_L2=0.0024
+  цил R=0.50   rel_L2=0.0019
+  цил R=0.40   rel_L2=0.0019
+  цил R=0.30   rel_L2=0.0026
+  шар R=0.50   rel_L2=0.0015
+  шар R=0.42   rel_L2=0.0014
+  шар R=0.35   rel_L2=0.0019
+  средний=0.0019
+--- ЭКСТРАПОЛЯЦИЯ по размеру (вне обученного диапазона) ---
+  шар R=0.30   (λ₁=109.7) rel_L2=0.0042
+  шар R=0.25   (λ₁=157.9) rel_L2=0.0075
+  шар R=0.22   (λ₁=203.9) rel_L2=0.0108
+  цил R=0.25   (λ₁=102.4) rel_L2=0.0079
+  цил R=0.20   (λ₁=154.4) rel_L2=0.0218
+  цил R=0.50   (λ₁=43.3) rel_L2=2.3360
+чекпойнт -> e4_unified_spectral_gwn.pt
+=== последние LBFGS ===
+  [LBFGS +8700] held=0.0019 * (16415c)
+  [LBFGS +9000] held=0.0018 (16891c)

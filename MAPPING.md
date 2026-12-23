@@ -1,6 +1,8 @@
-# Current manuscript results map (version 35)
+# Historical computational source map
 
-Original archive filenames are retained and may use older numbering. The website gallery is authoritative for the current 26 figure numbers. Historical records, digitized values and fixed-checkpoint evaluations are distinct.
+For the final manuscript use [the complete result-to-source map](reproducibility/RESULTS_MAP.csv) and [results guide](reproducibility/RESULTS_GUIDE.md). The following earlier mapping retains the original figure and table numbering.
+
+Original archive filenames are retained and may use older numbering. The earlier gallery used 26 figure numbers; final artwork follows the numbering in the current source map. Historical records, digitized values and fixed-checkpoint evaluations are distinct.
 
 | Table | Source | Status |
 |---|---|---|

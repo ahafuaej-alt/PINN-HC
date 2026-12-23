@@ -1,0 +1,122 @@
+{
+  "validation": [
+    {
+      "domain": "куб",
+      "n": 4000,
+      "points_sha256": "2aeb1c42c85a83fde40e573705d89bdd188e13b19d292cdaa28c6e257cc2ad76",
+      "reference_sha256": "6ef2c0d4f3103c7955d305b35e322fc2a5c4bc8ef45c5b10b7d93defd571252b"
+    },
+    {
+      "domain": "цилиндр R=0.50",
+      "n": 4000,
+      "points_sha256": "f069f123fd0fe34e3ecde19ac147437d400e11dd0ee5760a07a0456e05702ca7",
+      "reference_sha256": "ec4536fc9df6cd5104506e413fe2df0a8480e46d90bea74aa6af2a9b2d072e0d"
+    },
+    {
+      "domain": "цилиндр R=0.40",
+      "n": 4000,
+      "points_sha256": "7bfbe902405bae44ff143d13830422a5aadf5abee80b3f122f1ccae9a86b79b9",
+      "reference_sha256": "7b62ebab9e4d7120b03ef66adaa70ca9811aa91d3e309d507cc9f1a0306c3c1b"
+    },
+    {
+      "domain": "цилиндр R=0.30",
+      "n": 4000,
+      "points_sha256": "36ee67201b41f1f57e87649e4c7643bf9e9d338a7536266d4b80f4114a7b4219",
+      "reference_sha256": "cd2baedca5a6c1da79ebb5545efea969dbaa5e976f56b97fc0e34444bcf42db5"
+    },
+    {
+      "domain": "шар R=0.50",
+      "n": 4000,
+      "points_sha256": "3e819bf1fddce624beae1698fe0c165f60f9a0adbfc66f7654db2a167c4fd1da",
+      "reference_sha256": "cd729ba44274639b463ac06e13ee5b4d1615a0e2d4a4a886f555f4afd2d1cf78"
+    },
+    {
+      "domain": "шар R=0.42",
+      "n": 4000,
+      "points_sha256": "0045ae3271a862d94decbf1ad55f588734a99d73665a8a5b591ff0fb9611edce",
+      "reference_sha256": "064040f28baed6a0f668d2463d0cd77203c219e40e6344cc1d791aa379a3c54c"
+    },
+    {
+      "domain": "шар R=0.35",
+      "n": 4000,
+      "points_sha256": "1063c8c1f13e62e474257bf7cf3b7efccf8c9c0216fc4d93ceec9f9ffd2a9467",
+      "reference_sha256": "24beacb43e577d2aa1d12226da25e2edf98b4b9e857a16165c5eba3ca0aa0647"
+    }
+  ],
+  "test": [
+    {
+      "domain": "куб",
+      "n": 15000,
+      "points_sha256": "428023bbf164b96f8783ae562e9094af7a9d707f8d8e166a3b7c4bf1aa39cec1",
+      "reference_sha256": "802ccaf6d88b4b5ee2bb7827acfb83c51dbe99e21b6707dd8a6127df6503f9cf"
+    },
+    {
+      "domain": "цилиндр R=0.50",
+      "n": 15000,
+      "points_sha256": "a9d1fc3934a1f951ec902d93d27ff22ea29640f8dcc7d73a1650365fbb6e7b12",
+      "reference_sha256": "d23d705505023afd8d182c0ca81d60bbb8940fea87f83a064b3b99b0e0deb6cb"
+    },
+    {
+      "domain": "цилиндр R=0.40",
+      "n": 15000,
+      "points_sha256": "5f4b8222cf701aa33d672c0874ffbee3510820c434ae595d8434b17b3f58483f",
+      "reference_sha256": "77307e7b8e837df6a2c03ff321403f6021349496dd2f2b583424871229e13c1f"
+    },
+    {
+      "domain": "цилиндр R=0.30",
+      "n": 15000,
+      "points_sha256": "761f1f955352f47948f2fb82c37efdb86a66030b2319621dd8ba87276958af5e",
+      "reference_sha256": "ac2ac208cbd64d99db89cbfca27bf55be967f1d5ff1e88e45086c158a0002940"
+    },
+    {
+      "domain": "шар R=0.50",
+      "n": 15000,
+      "points_sha256": "12ad0d793cb2a1974a920823da2e64a416211fc8ea842e4d898e6b00ff063164",
+      "reference_sha256": "a3efc1b0b7df7133f309bb2ba822964f90e072da74887ce1477f9f2a6d08f79d"
+    },
+    {
+      "domain": "шар R=0.42",
+      "n": 15000,
+      "points_sha256": "4a921ad8a50298e73459e9ad53d72ab3216510ffc13fcb54f6e36ce43af41678",
+      "reference_sha256": "45f02a4eb24af43b48933d2d082c600720c3fcfe32aec40a7139d8a475800341"
+    },
+    {
+      "domain": "шар R=0.35",
+      "n": 15000,
+      "points_sha256": "1b4c1c7b7e1b258d817a9156c8d2403022a13763fe0034bfda4550806b3083e3",
+      "reference_sha256": "e5c6c89786c42f8b7218696149368cdab9a23e6c33237658655eeb4592029050"
+    }
+  ],
+  "transfer": [
+    {
+      "domain": "шар R=0.30",
+      "n": 8000,
+      "points_sha256": "4f7bc822b50084e2b399ceea85a2107c72111ee78fdf6b30d4d31c6fc38ce187",
+      "reference_sha256": "82b95fab6c7ffadbd11ddc21a1d90c7786dcbf15c07e8b778a46f3c1daa482ae"
+    },
+    {
+      "domain": "шар R=0.25",
+      "n": 8000,
+      "points_sha256": "4d45332eb01bbba42c089d8de74e7b43bde61cbb667d2d1a0c7632e594f89e5f",
+      "reference_sha256": "1520c4879358f612c71e862f226276f6bedbe30690cc53940c2702a97cd6ebd9"
+    },
+    {
+      "domain": "шар R=0.22",
+      "n": 8000,
+      "points_sha256": "89fe0d751bfab83aeb7c6e297556a85b6e78f93927bbb66bf5bdec06ac543ab1",
+      "reference_sha256": "40f9a6bb38b22e8db2a4652f8837aefc7f894c69137c6c7641baedccf3905ec6"
+    },
+    {
+      "domain": "цилиндр R=0.25",
+      "n": 8000,
+      "points_sha256": "1ccfd7bda31a1f8e1f8dc580efc1d3d73958ed315ce03ecec526967d0447ceb0",
+      "reference_sha256": "101cf1bb48725a70a2499fca58f8698ef6fcccbaf7b31668c73ed4b386121f2c"
+    },
+    {
+      "domain": "цилиндр R=0.20",
+      "n": 8000,
+      "points_sha256": "6c101097f46f0612da2c64cabd34c1263babaac62937090bb82b6ad85d7c511e",
+      "reference_sha256": "c707e7bdd3cac726a87451b546625c3f0da77d69a445af828b3440fff241019f"
+    }
+  ]
+}

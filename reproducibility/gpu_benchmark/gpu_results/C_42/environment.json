@@ -1,0 +1,30 @@
+{
+  "variant": "C",
+  "seed": 42,
+  "parameters": 84657,
+  "active_parameters": 84632,
+  "smoke": false,
+  "python": "3.11.9 (tags/v3.11.9:de54cf5, Apr  2 2024, 10:12:12) [MSC v.1938 64 bit (AMD64)]",
+  "platform": "Windows-10-10.0.19042-SP0",
+  "cpu": "AMD64 Family 23 Model 8 Stepping 2, AuthenticAMD",
+  "host_ram_bytes": 17088888832,
+  "torch": "2.7.1+cu118",
+  "cuda": "11.8",
+  "device": "cuda:0",
+  "gpu": "NVIDIA GeForce RTX 3070",
+  "vram_bytes": 8589410304,
+  "dtype": "float64",
+  "source_sha256": "462189d3fc4ed9afc2e04bf4a870c735977ea1a3a3e491440a37663127646383",
+  "fd_h": 0.0001,
+  "deterministic_algorithms": false,
+  "steps": 300,
+  "optimizer": "Adam and cosine",
+  "train_sample_seed": 42,
+  "eval_sample_seed": 777,
+  "optimizer_lr": 0.0016,
+  "cube_features": [
+    1.7956629979297578,
+    -1.5253115525979295,
+    1.5837899842097025
+  ]
+}

@@ -1,0 +1,16 @@
+# Evidence and reproducibility limits
+
+The final manuscript and Supplementary Material S1 provide author-confirmed hardware configurations: GTX 1070 Ti for the 2D square and GTX 1060 3 GB for the 3D specialist and unified models. Earlier source records are retained for computational provenance; they do not supersede the final author-confirmed configurations. The original unified checkpoint has 84,657 stored and 84,632 active parameters.
+
+The retained full-budget checkpoints provide aggregate objective and reference-validation histories only. The separate short-budget CPU histories report individual losses and do not establish full-budget convergence histories. Historical curves may be digitized or recorded rather than reproduced from original weights. The paired reduced-budget comparisons do not isolate every element of the full-budget procedure. The GPU measurement and CPU workload boundaries differ; timing and memory comparisons are workload-dependent. Frozen-model reference and residual checks qualify accuracy rather than establish mathematical error bounds.
+
+
+- Original 2D and cylinder/sphere weights, complete training-point arrays and full historical settings are unavailable. Historical notebook outputs remain evidence, not proof of an exact rerun. The 15 reduced-budget trained weights are unavailable; retain the run metrics and paired initial/collocation fingerprints.
+- Repetition means and sample SDs are descriptive across three seeds, not statistical-significance claims or an isolation of initialization versus resampling effects. The coordinate arm couples space/time scaling; E1-D also changes auxiliary and residual scales.
+- GPU A/B differ in formulation; B/C compare derivative implementations in the same mixed formulation. Report PyTorch allocator memory, not system memory; do not impute OOM measurements. Single-thread CPU comparison is workload-specific, not lifecycle efficiency.
+- The historical positive-product membership mask admitted exterior points for the reduced-height cylinder; its historical 233.5968% error is invalid as a physical-domain result. The corrected frozen-model error uses explicit radial and axial membership (8.805419%). FD neighbours can extend beyond the physical domain even when the centre is valid.
+- Reference refinement, sampled mixed/direct residuals and fixed-weight derivative probes are numerical checks, not rigorous global bounds or evidence of retrained stencil sensitivity. The ellipsoid eigenvalue lacks an independent reference. The specialist sphere reference centre-limit correction is analytical and not a new evaluation of absent specialist weights.
+- The unseen prism results limit frozen reuse across new shape classes. Spectral factors alone do not ensure accurate learned profiles at new shapes.
+- The retained original source and checkpoint are byte-identical to archived counterparts; portable launchers accept local relative paths/device selection and were statically checked. Historical filenames and scientific outputs are preserved. Exact environment installation, scientific runtime and availability of matching wheels are not independently established.
+
+See [RESULTS_GUIDE.md](RESULTS_GUIDE.md) and [RESULTS_MAP.csv](RESULTS_MAP.csv) for the corresponding records.

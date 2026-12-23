@@ -1,0 +1,106 @@
+{
+  "seed": 42,
+  "variant": "spectral",
+  "initial_sha256": "6941a0faf14ea7c9f2b56f76ff406b1d3468b4e45f4ac8a7821957a4e49d7022",
+  "batch_sha256": [
+    [
+      "43534935c499ddf1fab935d6c7382592e0cb868b1f5f7f9626198e45e5f4f68c",
+      "e5681bca0994131164b81e65a5dab6d5fe4bf681a7ecd11ca512300f1a8d09c5",
+      "521697adce887c4373dfe584aa4dd5e1e982651129d6f83b560f65d18f48fb65",
+      "a9a2b635b9f3b4063b52c34754edd1bb444041942d9565536b3cd02eafc53604",
+      "ef55861e6745f44d9b2cc329d8046a0c5dec9baec62e18440742fc8409c37c0d",
+      "01ccb19a5d6bfbcd628992fe3ada2e10861005f52a8492eb143aec7ce62c80f8",
+      "ff88a6a008992b4ec113285a64e8ec8a5ca4e85d47b03cf476dd4d8fdc6f645f"
+    ],
+    [
+      "b5ea8f12a5faa1fe5bf3f9258ed96484ab115611d1619563d2a52bafd5909ff1",
+      "b992a1ca241756fd2119db96cc12937e7d5030547657eaa2f2598f594266401c",
+      "4ccedae56cea240dc61dc9a474d4cd905991c54d75eb0f4f423e3259ba546370",
+      "34fc41246cb9ae87cb21159d76dbd18b3f7b5e3412d50ae301f9d568c466b76f",
+      "5b7c032604a9d95d040fe8ed2967a20030472b3268b29cf0205da72423a26b5e",
+      "4a5e488bd15611b3b93095861bb7926246fdd6c63fa13ff1a3fd334b370eb567",
+      "c1abb008a113e50ce68931dbc9f8c46fbba3974da3c4574987a2f5f4485b0827"
+    ],
+    [
+      "bf9eaed8098780937f36efc265066da62dcc01987927facf806bf6ce0cf41197",
+      "043e18626967d80da46040eec1a86a4bef0afb231b338d6b08c5df673baca317",
+      "55007d3f6d6f5dc277749f649682cb12bec03169a92fe627c78398d8f8137b83",
+      "2381320130c40c646a2440fa57640c577945293c9768d4faef790200a6891126",
+      "5a8a68c356f2e2e6654321d9d780767f4cf291a7bf7ba78d3b0024ec1000de2d",
+      "a617bf44a8cb2ad44b447162e2f9733e794e8317a23738b60f1f78f6d48aaece",
+      "aeeb5dd9364f3d01919df8ce5b33315a0f37dd7cb15bebf0a32c81cf02b4cd4b"
+    ],
+    [
+      "089ab71a471fba3dddbbc8e6237a357ad5286e556dc20a28887b353f9f8b3db8",
+      "7247566db9f4aad8deb7d10a1cf97288d1d9dcd6c57b9ea5309edb7f375f923c",
+      "cb9636a21cb15f14424be1baa5576ced94f2edab060a97c1303f74d04d535efd",
+      "09e3a85d680812399c2474264ebe4a4306189b4399190d3e98daeeadca0621c4",
+      "b4622714dba8a289e175f424c2186b9e61d11a20d60229878e0152788d3a4733",
+      "e6b9c7e450850cc17a0dd3146cbd3eb8fd22d56de461be207311c94ce599d26f",
+      "186500a69c8faf738f6832e9bd795079f127d322907c650b03804aacfa22ebb7"
+    ],
+    [
+      "03d780a95ee0f0357fb19f1850767d181c5435d024933b9669d388066e3f6e70",
+      "26766042138540329c12bbe1af7d830bf7d33a9cfae0b7bbb379111c38df8e3c",
+      "ada0a4ed10ef4694faad80bd15e0a1f591deec9c28afa31eaeb9c6f18bb6b331",
+      "dab4e29d150119cb217a4d28de228ba9d811d5b0a690610a2082ddca088e131a",
+      "90d7af27d433b69e7b16f8bafb9e34a1deb29cfec9bce320d52081c0e4241d2e",
+      "d8d1c8b51f5a3b3f207368cae6e733d466b018391e219bd90599b6357fb9cfcb",
+      "bfa459d0ca2866aa747d6fcf30f48351528291c7d2f7847b42ef796ef7508955"
+    ]
+  ],
+  "selected_chunk": 4,
+  "validation_l2": 0.15449424018657357,
+  "test": {
+    "domains": {
+      "куб": 0.14245312371928184,
+      "цилиндр R=0.50": 0.13285184113635332,
+      "цилиндр R=0.40": 0.15969704131296414,
+      "цилиндр R=0.30": 0.19688216518992224,
+      "шар R=0.50": 0.13011457222273237,
+      "шар R=0.42": 0.14824447970909876,
+      "шар R=0.35": 0.17045035833804925
+    },
+    "mean": 0.15438479737548597
+  },
+  "transfer": {
+    "domains": {
+      "шар R=0.30": 0.17790627869802586,
+      "шар R=0.25": 0.175883571925836,
+      "шар R=0.22": 0.18630455009055713,
+      "цилиндр R=0.25": 0.22030071511632374,
+      "цилиндр R=0.20": 0.24777333090293546
+    },
+    "mean": 0.20163368934673565
+  },
+  "adam_updates": 300,
+  "lbfgs": [
+    {
+      "chunk": 1,
+      "validation_l2": 0.2879877149429574,
+      "cumulative_iterations": 25,
+      "cumulative_closures": 28
+    },
+    {
+      "chunk": 2,
+      "validation_l2": 0.2376538795819619,
+      "cumulative_iterations": 50,
+      "cumulative_closures": 54
+    },
+    {
+      "chunk": 3,
+      "validation_l2": 0.19030663001526468,
+      "cumulative_iterations": 75,
+      "cumulative_closures": 80
+    },
+    {
+      "chunk": 4,
+      "validation_l2": 0.15449424018657357,
+      "cumulative_iterations": 100,
+      "cumulative_closures": 106
+    }
+  ],
+  "adam_seconds": 45.73499999998603,
+  "lbfgs_seconds": 18.48499999998603,
+  "peak_cuda_allocated": 425790976
+}

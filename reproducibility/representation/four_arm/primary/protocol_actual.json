@@ -1,0 +1,45 @@
+{
+  "stage": "PRIMARY",
+  "domains": [
+    "куб",
+    "цилиндр R=0.50",
+    "цилиндр R=0.40",
+    "цилиндр R=0.30",
+    "шар R=0.50",
+    "шар R=0.42",
+    "шар R=0.35"
+  ],
+  "transfer": [
+    "шар R=0.30",
+    "шар R=0.25",
+    "шар R=0.22",
+    "цилиндр R=0.25",
+    "цилиндр R=0.20"
+  ],
+  "seeds": [
+    42,
+    137,
+    2026
+  ],
+  "variants": [
+    "plain",
+    "amplitude",
+    "spectral",
+    "coordinates"
+  ],
+  "ncoll": 384,
+  "adam": 300,
+  "lbfgs_chunks": 4,
+  "lbfgs_max_iter_per_chunk": 25,
+  "resample": 75,
+  "fd_h": 0.0001,
+  "source_sha256": "462189d3fc4ed9afc2e04bf4a870c735977ea1a3a3e491440a37663127646383",
+  "device": "NVIDIA GeForce RTX 3070",
+  "pytorch": "2.7.1+cu118",
+  "cuda": "11.8",
+  "dtype": "float64",
+  "threads": 1,
+  "nvalid": 4000,
+  "ntest": 15000,
+  "ntransfer": 8000
+}

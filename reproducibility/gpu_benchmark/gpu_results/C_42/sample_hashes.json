@@ -1,0 +1,10 @@
+{
+  "collocation_sha256": [
+    "47281ddcf4b5c12f4f8d8932743ea59326758f11509f9f4b10a5b304e2442278",
+    "fda5525d8aa049c6e0dd32131c8d46ed78fd7a77e4e67070a324ba303fa5733d"
+  ],
+  "test_points_sha256": "d0def5e4f8c0f67a74b6d35b10dd1503a3b1f49fca1454923ecb5cfe6b9eb7e6",
+  "test_reference_sha256": "342ae38de6127202f4f0e7fb0854acf1509d4854c5e2b4c0ef50ffa2911901ea",
+  "train_rng": "numpy default_rng",
+  "eval_rng": "numpy default_rng"
+}

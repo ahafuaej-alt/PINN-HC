@@ -1,0 +1,25 @@
+{
+  "status": "PASS",
+  "training": false,
+  "scope": "manufactured fields, chain rule only; not trained E1-D or validation of PINN accuracy",
+  "rows": [
+    {
+      "lambda1": 29.608813203268074,
+      "AD_chain_max_abs": 1.4210854715202004e-14,
+      "FD_chain_max_abs": 5.60067547894505e-11,
+      "FD_vs_AD_normalized_max_abs": 3.6522182256248925e-07
+    },
+    {
+      "lambda1": 39.47841760435743,
+      "AD_chain_max_abs": 2.1316282072803006e-14,
+      "FD_chain_max_abs": 7.86855025580735e-11,
+      "FD_vs_AD_normalized_max_abs": 6.492803539259739e-07
+    },
+    {
+      "lambda1": 203.91744630349913,
+      "AD_chain_max_abs": 1.1368683772161603e-13,
+      "FD_chain_max_abs": 4.426112809596816e-10,
+      "FD_vs_AD_normalized_max_abs": 1.7325632541087543e-05
+    }
+  ]
+}

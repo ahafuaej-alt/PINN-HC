@@ -1,0 +1,302 @@
+[
+  {
+    "kind": "cube",
+    "radius": null,
+    "height": 1,
+    "subset": "interior",
+    "temperature": {
+      "rel_l2": 0.0023914030909298225,
+      "rmse": 0.000118167403456064,
+      "max_abs": 0.0006723633325610517,
+      "min_prediction": 0.0014771335318096257,
+      "n": 256
+    },
+    "negative_fraction": 0.0,
+    "negative_time_derivative_fraction": 0.24609375,
+    "ad_original_pde_rms": 0.052933055746682216,
+    "aux_vs_ad_gradient_rms": 0.0021695692806494326,
+    "aux_vs_series_gradient": {
+      "rel_l2": 0.01383265202661969,
+      "rmse": 0.002052320953150421,
+      "max_abs": 0.02058172880454653,
+      "min_prediction": -0.5165937132888906,
+      "n": 768
+    },
+    "fd_mixed_pde_rms": 0.004069881078620783
+  },
+  {
+    "kind": "cube",
+    "radius": null,
+    "height": 1,
+    "subset": "near_boundary",
+    "temperature": {
+      "rel_l2": 0.02085081446064295,
+      "rmse": 4.230872210358963e-05,
+      "max_abs": 0.00023688959548980276,
+      "min_prediction": 1.5575800923238754e-05,
+      "n": 256
+    },
+    "negative_fraction": 0.0,
+    "negative_time_derivative_fraction": 0.28125,
+    "ad_original_pde_rms": 0.25128416331221287,
+    "aux_vs_ad_gradient_rms": 0.00920588935141042,
+    "aux_vs_series_gradient": {
+      "rel_l2": 0.04217876683094473,
+      "rmse": 0.008302922197699849,
+      "max_abs": 0.05552916585499574,
+      "min_prediction": -0.5492056843873026,
+      "n": 768
+    },
+    "fd_mixed_pde_rms": 0.011876337753162455
+  },
+  {
+    "kind": "cube",
+    "radius": null,
+    "height": 1,
+    "subset": "early_time",
+    "temperature": {
+      "rel_l2": 0.0751672443605546,
+      "rmse": 0.00035747746246418,
+      "max_abs": 0.0014765445379984834,
+      "min_prediction": 0.00019135659989547387,
+      "n": 256
+    },
+    "negative_fraction": 0.0,
+    "negative_time_derivative_fraction": 0.0,
+    "ad_original_pde_rms": 0.15398437011849556,
+    "aux_vs_ad_gradient_rms": 0.005581338208505569,
+    "aux_vs_series_gradient": {
+      "rel_l2": 0.27808395645813855,
+      "rmse": 0.005251488355993624,
+      "max_abs": 0.03659085459904785,
+      "min_prediction": -0.11040593332461622,
+      "n": 768
+    },
+    "fd_mixed_pde_rms": 0.031564188629547706
+  },
+  {
+    "kind": "sphere",
+    "radius": 0.5,
+    "height": 1,
+    "subset": "interior",
+    "temperature": {
+      "rel_l2": 0.0013810895316754915,
+      "rmse": 5.796835752036631e-05,
+      "max_abs": 0.00030266255286795496,
+      "min_prediction": 0.0056831170861211654,
+      "n": 256
+    },
+    "negative_fraction": 0.0,
+    "negative_time_derivative_fraction": 0.32421875,
+    "ad_original_pde_rms": 0.006732382677032557,
+    "aux_vs_ad_gradient_rms": 0.0005704207029399169,
+    "aux_vs_series_gradient": {
+      "rel_l2": 0.003718167410387669,
+      "rmse": 0.0005069438904518532,
+      "max_abs": 0.002509251218289127,
+      "min_prediction": -0.31136693306664054,
+      "n": 768
+    },
+    "fd_mixed_pde_rms": 0.000895052876961881
+  },
+  {
+    "kind": "sphere",
+    "radius": 0.5,
+    "height": 1,
+    "subset": "near_boundary",
+    "temperature": {
+      "rel_l2": 0.002869187993317034,
+      "rmse": 5.382573216208303e-06,
+      "max_abs": 3.317822661530034e-05,
+      "min_prediction": 1.3995946157323646e-05,
+      "n": 256
+    },
+    "negative_fraction": 0.0,
+    "negative_time_derivative_fraction": 0.20703125,
+    "ad_original_pde_rms": 0.02623900315265832,
+    "aux_vs_ad_gradient_rms": 0.0009390930559425759,
+    "aux_vs_series_gradient": {
+      "rel_l2": 0.0039262198595121055,
+      "rmse": 0.0007359887248943285,
+      "max_abs": 0.0035873176063272935,
+      "min_prediction": -0.32865482105520083,
+      "n": 768
+    },
+    "fd_mixed_pde_rms": 0.0015732219917586172
+  },
+  {
+    "kind": "sphere",
+    "radius": 0.5,
+    "height": 1,
+    "subset": "early_time",
+    "temperature": {
+      "rel_l2": 0.022183285434930387,
+      "rmse": 0.00011167577246483422,
+      "max_abs": 0.0003317433765598376,
+      "min_prediction": 0.0001280265752981619,
+      "n": 256
+    },
+    "negative_fraction": 0.0,
+    "negative_time_derivative_fraction": 0.0,
+    "ad_original_pde_rms": 0.06257476475233865,
+    "aux_vs_ad_gradient_rms": 0.0024438517067894554,
+    "aux_vs_series_gradient": {
+      "rel_l2": 0.11971819856099333,
+      "rmse": 0.00215212628933173,
+      "max_abs": 0.010378673635584368,
+      "min_prediction": -0.08903594660669847,
+      "n": 768
+    },
+    "fd_mixed_pde_rms": 0.0030454533097225922
+  },
+  {
+    "kind": "cylinder",
+    "radius": 0.5,
+    "height": 1,
+    "subset": "interior",
+    "temperature": {
+      "rel_l2": 0.001825779488423138,
+      "rmse": 8.615388188820745e-05,
+      "max_abs": 0.00047547858988403885,
+      "min_prediction": 0.002840195699408988,
+      "n": 256
+    },
+    "negative_fraction": 0.0,
+    "negative_time_derivative_fraction": 0.234375,
+    "ad_original_pde_rms": 0.013956000265753403,
+    "aux_vs_ad_gradient_rms": 0.000984306072424992,
+    "aux_vs_series_gradient": {
+      "rel_l2": 0.0066500750010924335,
+      "rmse": 0.0009698523018781839,
+      "max_abs": 0.00536384545381946,
+      "min_prediction": -0.4431781978548105,
+      "n": 768
+    },
+    "fd_mixed_pde_rms": 0.0015939481301384365
+  },
+  {
+    "kind": "cylinder",
+    "radius": 0.5,
+    "height": 1,
+    "subset": "near_boundary",
+    "temperature": {
+      "rel_l2": 0.01642551660589899,
+      "rmse": 3.353335193915388e-05,
+      "max_abs": 0.00011431858574750928,
+      "min_prediction": 1.9939062225072805e-05,
+      "n": 256
+    },
+    "negative_fraction": 0.0,
+    "negative_time_derivative_fraction": 0.26953125,
+    "ad_original_pde_rms": 0.13497716244907212,
+    "aux_vs_ad_gradient_rms": 0.0033042675360246657,
+    "aux_vs_series_gradient": {
+      "rel_l2": 0.020265712929389768,
+      "rmse": 0.003948640523331026,
+      "max_abs": 0.03070732804040595,
+      "min_prediction": -0.49060824455183893,
+      "n": 768
+    },
+    "fd_mixed_pde_rms": 0.00517518790234657
+  },
+  {
+    "kind": "cylinder",
+    "radius": 0.5,
+    "height": 1,
+    "subset": "early_time",
+    "temperature": {
+      "rel_l2": 0.04182695136320985,
+      "rmse": 0.00020759357134918476,
+      "max_abs": 0.0008502736867978598,
+      "min_prediction": 0.00011711514318089836,
+      "n": 256
+    },
+    "negative_fraction": 0.0,
+    "negative_time_derivative_fraction": 0.0,
+    "ad_original_pde_rms": 0.11291086148965927,
+    "aux_vs_ad_gradient_rms": 0.0035993806539946736,
+    "aux_vs_series_gradient": {
+      "rel_l2": 0.19600736616500117,
+      "rmse": 0.003492606867769179,
+      "max_abs": 0.022451941866038355,
+      "min_prediction": -0.11168192132804752,
+      "n": 768
+    },
+    "fd_mixed_pde_rms": 0.009299289435325514
+  },
+  {
+    "kind": "cylinder",
+    "radius": 0.5,
+    "height": 0.7,
+    "subset": "interior",
+    "temperature": {
+      "rel_l2": 0.08733982734973877,
+      "rmse": 0.00328208753982565,
+      "max_abs": 0.00788458442320665,
+      "min_prediction": 0.0031667056406370197,
+      "n": 256
+    },
+    "negative_fraction": 0.0,
+    "negative_time_derivative_fraction": 0.47265625,
+    "ad_original_pde_rms": 0.2151707312619246,
+    "aux_vs_ad_gradient_rms": 0.012537132449559726,
+    "aux_vs_series_gradient": {
+      "rel_l2": 0.1535993454861478,
+      "rmse": 0.01891474047819889,
+      "max_abs": 0.06659474879810023,
+      "min_prediction": -0.44447893902040503,
+      "n": 768
+    },
+    "fd_mixed_pde_rms": 0.19875630191441127
+  },
+  {
+    "kind": "cylinder",
+    "radius": 0.5,
+    "height": 0.7,
+    "subset": "near_boundary",
+    "temperature": {
+      "rel_l2": 0.16069134126499685,
+      "rmse": 0.00028227270906785914,
+      "max_abs": 0.0008781907932677501,
+      "min_prediction": 2.867144447902947e-06,
+      "n": 256
+    },
+    "negative_fraction": 0.0,
+    "negative_time_derivative_fraction": 0.4375,
+    "ad_original_pde_rms": 0.4052992949436467,
+    "aux_vs_ad_gradient_rms": 0.009523697333621203,
+    "aux_vs_series_gradient": {
+      "rel_l2": 0.1531093235519978,
+      "rmse": 0.02613295499735125,
+      "max_abs": 0.09433469427415714,
+      "min_prediction": -0.5286662875476625,
+      "n": 768
+    },
+    "fd_mixed_pde_rms": 0.322771231475317
+  },
+  {
+    "kind": "cylinder",
+    "radius": 0.5,
+    "height": 0.7,
+    "subset": "early_time",
+    "temperature": {
+      "rel_l2": 0.12963204857073457,
+      "rmse": 0.0006385822442948821,
+      "max_abs": 0.002107755113128806,
+      "min_prediction": 0.0001510401100698834,
+      "n": 256
+    },
+    "negative_fraction": 0.0,
+    "negative_time_derivative_fraction": 0.0,
+    "ad_original_pde_rms": 0.1828338736769617,
+    "aux_vs_ad_gradient_rms": 0.009786822200529757,
+    "aux_vs_series_gradient": {
+      "rel_l2": 0.5400884709233942,
+      "rmse": 0.009156347936445756,
+      "max_abs": 0.04755628304424057,
+      "min_prediction": -0.07243641956847974,
+      "n": 768
+    },
+    "fd_mixed_pde_rms": 0.17106918060261656
+  }
+]

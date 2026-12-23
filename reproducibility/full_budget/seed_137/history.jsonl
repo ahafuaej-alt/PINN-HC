@@ -1,0 +1,38 @@
+{"stage": "Adam", "step": 250, "validation": 0.27308426937504865, "loss": 0.1269831620915416, "seed": 137, "seconds": 147.30802180000046}
+{"stage": "Adam", "step": 500, "validation": 0.15967578076642158, "loss": 0.09595339408874005, "seed": 137, "seconds": 294.9632924000007}
+{"stage": "Adam", "step": 750, "validation": 0.07928465634545953, "loss": 0.06728063704898676, "seed": 137, "seconds": 443.3530060999992}
+{"stage": "Adam", "step": 1000, "validation": 0.06057810304615615, "loss": 0.0516288474704139, "seed": 137, "seconds": 592.9947815999994}
+{"stage": "Adam", "step": 1250, "validation": 0.054193289705922645, "loss": 0.036178930655536304, "seed": 137, "seconds": 743.3574811000008}
+{"stage": "Adam", "step": 1500, "validation": 0.051400267521371945, "loss": 0.029373110201502923, "seed": 137, "seconds": 893.8095784000006}
+{"stage": "Adam", "step": 1750, "validation": 0.050152376811837436, "loss": 0.02650993054985053, "seed": 137, "seconds": 1044.2764674}
+{"stage": "Adam", "step": 2000, "validation": 0.04977083172360066, "loss": 0.027421202681519062, "seed": 137, "seconds": 1194.7355522999997}
+{"stage": "LBFGS", "chunk": 1, "iterations": 300, "closures": 306, "validation": 0.03133538174884925, "loss_start": 0.027799947497823333, "selected": true, "seed": 137, "seconds": 1387.7909145999993}
+{"stage": "LBFGS", "chunk": 2, "iterations": 600, "closures": 616, "validation": 0.01793047015636038, "loss_start": 0.006524293822794423, "selected": true, "seed": 137, "seconds": 1583.9667316999994}
+{"stage": "LBFGS", "chunk": 3, "iterations": 900, "closures": 931, "validation": 0.013545688296948414, "loss_start": 0.0031950910315327813, "selected": true, "seed": 137, "seconds": 1784.2897327}
+{"stage": "LBFGS", "chunk": 4, "iterations": 1200, "closures": 1243, "validation": 0.011526239652516054, "loss_start": 0.002114125435476243, "selected": true, "seed": 137, "seconds": 1982.9091385000002}
+{"stage": "LBFGS", "chunk": 5, "iterations": 1500, "closures": 1564, "validation": 0.009566592042257613, "loss_start": 0.0015534995898430258, "selected": true, "seed": 137, "seconds": 2186.9534266}
+{"stage": "LBFGS", "chunk": 6, "iterations": 1800, "closures": 1883, "validation": 0.007746904902223231, "loss_start": 0.0011966667912869124, "selected": true, "seed": 137, "seconds": 2389.9692956999997}
+{"stage": "LBFGS", "chunk": 7, "iterations": 2100, "closures": 2200, "validation": 0.006546613792063481, "loss_start": 0.0009420260745276093, "selected": true, "seed": 137, "seconds": 2591.376318899999}
+{"stage": "LBFGS", "chunk": 8, "iterations": 2400, "closures": 2520, "validation": 0.006061456629668126, "loss_start": 0.0007564326104299847, "selected": true, "seed": 137, "seconds": 2793.7694022999995}
+{"stage": "LBFGS", "chunk": 9, "iterations": 2700, "closures": 2841, "validation": 0.0055798094735015746, "loss_start": 0.0006213204460035058, "selected": true, "seed": 137, "seconds": 2997.7964027999997}
+{"stage": "LBFGS", "chunk": 10, "iterations": 3000, "closures": 3164, "validation": 0.0047977854053443516, "loss_start": 0.0005164921462654947, "selected": true, "seed": 137, "seconds": 3202.9816992999995}
+{"stage": "LBFGS", "chunk": 11, "iterations": 3300, "closures": 3483, "validation": 0.004286051887335808, "loss_start": 0.000428550723463571, "selected": true, "seed": 137, "seconds": 3405.7339521999993}
+{"stage": "LBFGS", "chunk": 12, "iterations": 3600, "closures": 3810, "validation": 0.0038594533393965765, "loss_start": 0.0003570887363934756, "selected": true, "seed": 137, "seconds": 3613.2699418}
+{"stage": "LBFGS", "chunk": 13, "iterations": 3900, "closures": 4135, "validation": 0.003450952222425701, "loss_start": 0.00030147361198318555, "selected": true, "seed": 137, "seconds": 3818.6504983999994}
+{"stage": "LBFGS", "chunk": 14, "iterations": 4200, "closures": 4459, "validation": 0.0031524715539224786, "loss_start": 0.0002598438372047916, "selected": true, "seed": 137, "seconds": 4023.9287467999993}
+{"stage": "LBFGS", "chunk": 15, "iterations": 4500, "closures": 4786, "validation": 0.0029994200917015487, "loss_start": 0.00022603963603285224, "selected": true, "seed": 137, "seconds": 4231.5023646}
+{"stage": "LBFGS", "chunk": 16, "iterations": 4800, "closures": 5112, "validation": 0.0029300117630462175, "loss_start": 0.000198869588525027, "selected": false, "seed": 137, "seconds": 4438.368134699999}
+{"stage": "LBFGS", "chunk": 17, "iterations": 5100, "closures": 5434, "validation": 0.0027234891536556246, "loss_start": 0.00017698593229972532, "selected": true, "seed": 137, "seconds": 4642.982158899999}
+{"stage": "LBFGS", "chunk": 18, "iterations": 5400, "closures": 5760, "validation": 0.0026402220579270033, "loss_start": 0.00015848080608610427, "selected": false, "seed": 137, "seconds": 4849.9319131}
+{"stage": "LBFGS", "chunk": 19, "iterations": 5700, "closures": 6083, "validation": 0.0025808007154008794, "loss_start": 0.00014345452525980906, "selected": true, "seed": 137, "seconds": 5054.511894599999}
+{"stage": "LBFGS", "chunk": 20, "iterations": 6000, "closures": 6410, "validation": 0.0024090407617493982, "loss_start": 0.0001304690138341892, "selected": true, "seed": 137, "seconds": 5260.8002883}
+{"stage": "LBFGS", "chunk": 21, "iterations": 6300, "closures": 6737, "validation": 0.0023779692064064455, "loss_start": 0.0001195764737750718, "selected": false, "seed": 137, "seconds": 5467.1285665000005}
+{"stage": "LBFGS", "chunk": 22, "iterations": 6600, "closures": 7065, "validation": 0.002301817438812964, "loss_start": 0.00010974873059129579, "selected": true, "seed": 137, "seconds": 5673.524114500001}
+{"stage": "LBFGS", "chunk": 23, "iterations": 6900, "closures": 7387, "validation": 0.002210467432560763, "loss_start": 0.00010098095738314883, "selected": false, "seed": 137, "seconds": 5875.695672000001}
+{"stage": "LBFGS", "chunk": 24, "iterations": 7200, "closures": 7714, "validation": 0.0021471246340798093, "loss_start": 9.421618964465693e-05, "selected": true, "seed": 137, "seconds": 6081.085710300001}
+{"stage": "LBFGS", "chunk": 25, "iterations": 7500, "closures": 8045, "validation": 0.0021171093276358068, "loss_start": 8.756540944664702e-05, "selected": false, "seed": 137, "seconds": 6288.914576300001}
+{"stage": "LBFGS", "chunk": 26, "iterations": 7800, "closures": 8373, "validation": 0.0020160671139436127, "loss_start": 8.142519638241552e-05, "selected": true, "seed": 137, "seconds": 6494.9825073}
+{"stage": "LBFGS", "chunk": 27, "iterations": 8100, "closures": 8702, "validation": 0.001967166967740239, "loss_start": 7.624192235625262e-05, "selected": false, "seed": 137, "seconds": 6701.4196655999995}
+{"stage": "LBFGS", "chunk": 28, "iterations": 8400, "closures": 9031, "validation": 0.0018833398988987841, "loss_start": 7.149979575494917e-05, "selected": true, "seed": 137, "seconds": 6908.2621002999995}
+{"stage": "LBFGS", "chunk": 29, "iterations": 8700, "closures": 9356, "validation": 0.0018339504531345774, "loss_start": 6.720880416302618e-05, "selected": false, "seed": 137, "seconds": 7113.298779}
+{"stage": "LBFGS", "chunk": 30, "iterations": 9000, "closures": 9689, "validation": 0.0017684038356568072, "loss_start": 6.342281309969145e-05, "selected": true, "seed": 137, "seconds": 7324.4184636}

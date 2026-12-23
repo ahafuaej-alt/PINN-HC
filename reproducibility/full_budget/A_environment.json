@@ -1,0 +1,27 @@
+{
+  "gpu": "NVIDIA GeForce RTX 3070",
+  "vram_bytes": 8589410304,
+  "torch": "2.7.1+cu118",
+  "cuda": "11.8",
+  "numpy": "2.4.4",
+  "scipy": "1.16.2",
+  "python": "3.11.9 (tags/v3.11.9:de54cf5, Apr  2 2024, 10:12:12) [MSC v.1938 64 bit (AMD64)]",
+  "os": "Windows-10-10.0.19042-SP0",
+  "cpu": "AMD64 Family 23 Model 8 Stepping 2, AuthenticAMD",
+  "dtype": "float64",
+  "deterministic_algorithms": false,
+  "source_sha256": "462189d3fc4ed9afc2e04bf4a870c735977ea1a3a3e491440a37663127646383",
+  "checkpoint_sha256": "0f084e9a2103f23be55c650ea908dcb34960236f3575c3e25ee6f5c5fea54553",
+  "samples_sha256": "d47d20d2fdb8bf91d1d3150a0ed38a84d8447474f7933f939e3ddd1030ed1f0e",
+  "sphere_center": {
+    "times": [
+      0.0,
+      0.01,
+      0.1,
+      1.0,
+      20.0
+    ],
+    "series_error": 2.7755575615628914e-17,
+    "steady_error": 2.2365719800215844e-06
+  }
+}

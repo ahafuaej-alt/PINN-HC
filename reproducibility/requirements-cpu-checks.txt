@@ -1,0 +1,5 @@
+# Exact versions reported by the separate CPU timing log (Python 3.12.16).
+# Install the recorded CPU PyTorch build separately if available.
+torch==2.16.0+cpu
+numpy==2.3.5
+scipy==1.17.0

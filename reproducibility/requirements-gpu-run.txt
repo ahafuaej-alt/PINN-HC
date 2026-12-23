@@ -1,0 +1,4 @@
+# Install the CUDA 11.8 PyTorch wheel separately using the documented index first.
+-r requirements-gpu.txt
+# Required by original/train_family_pinn.py; version from the repository's historical environment.
+matplotlib==3.10.8
