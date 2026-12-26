@@ -1,0 +1,12 @@
+{
+  "passed": true,
+  "forward_max_abs": 0.0,
+  "gradient_max_abs": 0.0,
+  "original_objective": 5.718897433665026,
+  "instrumented_objective": 5.718897433665026,
+  "equal_linear_weight_hashes": true,
+  "matched_sine_probability": true,
+  "descriptor_mask_invariance": true,
+  "fixed_logits_no_gradient": true,
+  "sampled_hard_conditions": true
+}

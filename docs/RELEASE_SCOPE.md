@@ -10,9 +10,13 @@ These computational materials accompany an unpublished manuscript.
 - Checkpoint stores 5 × 9 logits; only the first four are used for the final model. Current evaluation preserves this state dictionary.
 - The original corrected fixed-checkpoint path is distinct from the three additional full-budget repetitions, paired reduced-budget experiments, and computational benchmarks deposited in reproducibility/. Smoke training is an execution check. Historical solver scripts and notebook cells are retained, not repaired in place; they must not be used as the current corrected execution path.
 
+## Additional recorded experiments
+
+The full-budget component sums from the instrumented seed-42 repetition and six-configuration reduced-budget tests are available in [controlled experiments](../reproducibility/controlled_experiments/README.md). These are separate from the independent repetition statistics. The comparative GPU and CPU cost results concern cube workloads; direct transfer to the unseen prism is an accuracy test, not a timing benchmark.
+
 ## Provenance
 
-The online gallery uses final manuscript Figures 1–27 and supplementary Figures S1–S7. The displayed artwork is extracted from the final DOCX files; historical archive numbering and original plotting sources are retained. For Word-cropped panels, the gallery retains the complete original embedded composite. Historical raw arrays for earlier ablation curves are not all available; digitization and historical alternate runs are distinct. See the result-to-source map and supplementary protocols for recorded evidence and reproducibility scope.
+The online gallery uses final manuscript Figures 1–28 and supplementary Figures S1–S7. The displayed artwork is extracted from the final DOCX files; historical archive numbering and original plotting sources are retained. For Word-cropped panels, the gallery retains the complete original embedded composite. Historical raw arrays for earlier ablation curves are not all available; digitization and historical alternate runs are distinct. See the result-to-source map and supplementary protocols for recorded evidence and reproducibility scope.
 
 The 91 precomputed slices (13 domains × 7 times), modal coefficients, center curves, and λ₁ sensitivity data are new fixed-checkpoint/analytical computations, with scripts under `release_solver/`. The 41 × 41 interior slice metrics differ from space–time test errors. The center-limit plot for the specialist initial-mode reference is analytical only. No independent ellipsoid eigenvalue reference is available.
 

@@ -14,3 +14,5 @@ The retained full-budget checkpoints provide aggregate objective and reference-v
 - The retained original source and checkpoint are byte-identical to archived counterparts; portable launchers accept local relative paths/device selection and were statically checked. Historical filenames and scientific outputs are preserved. Exact environment installation, scientific runtime and availability of matching wheels are not independently established.
 
 See [RESULTS_GUIDE.md](RESULTS_GUIDE.md) and [RESULTS_MAP.csv](RESULTS_MAP.csv) for the corresponding records.
+
+The additional instrumented seed-42 run is not an independent fourth seed. Four physical residual histories are recorded on the sampled collocation sets, not bounds on pointwise errors or global convergence. The six-configuration comparisons characterize a paired reduced budget, and descriptor and mixture effects depend on the configuration. They do not establish the isolated contribution of each modification under full-budget training. The measured computational cost comparisons concern the cube, not the unseen triangular prism.

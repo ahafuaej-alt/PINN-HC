@@ -4,4 +4,4 @@ See the [complete result-to-source map](../reproducibility/RESULTS_MAP.csv) and 
 
 ## Historical source numbering
 
-See [the historical results map](../MAPPING.md) for archived numbering. The website includes a searchable 34-figure gallery and a machine-readable data crosswalk.
+See [the historical results map](../MAPPING.md) for archived numbering. The website includes a searchable 35-figure gallery and a machine-readable data crosswalk.

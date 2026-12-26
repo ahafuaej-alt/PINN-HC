@@ -6,7 +6,10 @@
 | Table 7 | Deposited cube checkpoint: 0.2792613%, R² 0.999987004, RMSE 2.44068e-4 and max error 2.85699e-3 on 20,000 held-out Sobol points. |
 | Table 8 | Recorded notebook: 0.43% and 0.68%. Original weights and raw prediction arrays unavailable; not a new inference reproduction. |
 | Table 9 and Section 3.5 | `results/release_family_evaluation.json`: freshly reevaluated original weights on CPU; mean 0.194606%; all five radius-transfer values match; reduced-height cylinder 8.805419%. |
-| Table 10 | Three grid resolutions reported in the manuscript. The supplied 44³ eigenvalue JSON and verification script reproduce the 44³ values. Ellipsoid has no independent reference eigenvalue. |
+| Table 12 | Three grid resolutions reported in the manuscript. The supplied 44³ eigenvalue JSON and verification script reproduce the 44³ values. Ellipsoid has no independent reference eigenvalue. |
+| Figure 27 and Supplementary Table S13 | Individual full-budget residual histories: 11,664 observations, including 9,626 closures; one instrumented seed-42 repetition, not an additional independent seed. |
+| Table 10 and Supplementary Table S14 | 18 matched reduced-budget runs across six configurations and three seeds. |
+| Table 11 | Measured cube GPU time and allocated-memory profiles, including two scalar-AD failures at 8,000 points. |
 | Figure 21 | Cube checkpoint analytical-series slice discrepancy ≈1.16e-3; different from the held-out test maximum. |
 | Current code | Five regression tests and one small CPU smoke training run passed during verification of the original evaluation workflow. The three additional full-budget repetitions and other recorded experiments are documented separately in [reproducibility/](reproducibility/README.md). |
 | Companion | Recomputed modal and λ₁ sensitivity data agree with manuscript rounded values; interactive slice and chart controls were tested, and the published companion and its deployed data and artwork were verified. The website displays precomputed data, not live inference. |

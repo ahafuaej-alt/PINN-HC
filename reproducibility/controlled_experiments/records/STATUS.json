@@ -1,0 +1,26 @@
+{
+  "status": "NUMERICAL_COMPLETE",
+  "mode": "all",
+  "smoke": false,
+  "completed": [
+    "ablation_42_D0_A9",
+    "ablation_42_D1_A9",
+    "ablation_42_D0_A4",
+    "ablation_42_D1_A4",
+    "ablation_42_D1_F4",
+    "ablation_42_D1_A4_rawgrad",
+    "ablation_137_D0_A9",
+    "ablation_137_D1_A9",
+    "ablation_137_D0_A4",
+    "ablation_137_D1_A4",
+    "ablation_137_D1_F4",
+    "ablation_137_D1_A4_rawgrad",
+    "ablation_2026_D0_A9",
+    "ablation_2026_D1_A9",
+    "ablation_2026_D0_A4",
+    "ablation_2026_D1_A4",
+    "ablation_2026_D1_F4",
+    "ablation_2026_D1_A4_rawgrad",
+    "full_seed42"
+  ]
+}

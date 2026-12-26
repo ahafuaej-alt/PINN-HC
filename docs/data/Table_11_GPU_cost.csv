@@ -1,0 +1,4 @@
+﻿Collocation points,A: scalar second-order AD,B: mixed first-order AD,C: mixed central FD
+384,254.24 / 199.0,120.31 / 97.4,24.23 / 134.7
+2500,271.52 / 1215.2,130.95 / 538.1,84.30 / 770.7
+8000,396.20 / 3756.7*,203.64 / 1641.1,250.99 / 2420.5

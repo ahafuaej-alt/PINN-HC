@@ -196,3 +196,27 @@ C17,Loss and reference usage,Component-wise pre-update losses; A one PDE compone
 C17,Optimizer / schedule,Adam 300; no L-BFGS
 C17,Hardware / timing,CPU numerical verification; not GPU timing benchmark
 C17,Interpretation,Short-budget independent diagnostics; not full-budget unified histories
+C18,Experiment type,Full-budget seed-42 repetition with individual loss logging
+C18,Model / workload,Same final unified model and training schedule as C09
+C18,Input → output,11 → 4
+C18,Architecture,6 × 128
+C18,Total / active parameters,"84,657 / 84,632"
+C18,Activation,"First sine; five adaptive four-function mixtures; nine logits stored, first four used"
+C18,Precision,FP64
+C18,Sampling / data,As C09; eight Adam batches and one fresh L-BFGS batch; same validation and test samples
+C18,Loss and reference usage,Four equally weighted physical MSEs/domain; no reference loss; analytical reference used for validation/selection and test
+C18,Optimizer / schedule,"2,000 Adam updates; 30 × 300 L-BFGS; patience six blocks; selected block 29"
+C18,Hardware / timing,"RTX 3070 (8 GiB); Windows 10; instrumented execution, not a standardized timing benchmark"
+C18,Interpretation,"Rerun of seed 42, not a fourth independent repetition; component histories in main manuscript Figure 27 and Supplementary Material S2, Section S2.10."
+C19,Experiment type,"Reduced-budget comparison of descriptors, activation mixture and gradient normalization"
+C19,Model / workload,Six paired configurations × three seeds; all retain the spectral amplitude/rise reconstruction
+C19,Input → output,11 → 4 (descriptor channels retained in all arms)
+C19,Architecture,6 × 128
+C19,Total / active parameters,"84,657 stored in all arms; 84,657 / 84,632 structurally active for nine-/four-function mixtures before descriptor masking; see Protocol S3"
+C19,Activation,"First sine; five four- or nine-function mixtures (adaptive), or fixed four-function mixture"
+C19,Precision,FP64
+C19,Sampling / data,"384/domain; resample 75; 4,000 validation and 15,000 test points per familiar domain; 8,000 per each transfer case, including reduced-height cylinder"
+C19,Loss and reference usage,"Same four mixed residual MSEs, spectral field and physical auxiliary gradients; reference temperatures excluded from optimization"
+C19,Optimizer / schedule,300 Adam updates and four L-BFGS blocks of up to 25 iterations; no patience stop
+C19,Hardware / timing,RTX 3070 (8 GiB); Windows 10; not a dedicated timing benchmark
+C19,Interpretation,"Paired seeds 42/137/2026; conditional reduced-budget contrasts, not full-budget ablation"

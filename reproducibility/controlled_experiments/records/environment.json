@@ -1,0 +1,28 @@
+{
+  "python": "3.11.9 (tags/v3.11.9:de54cf5, Apr  2 2024, 10:12:12) [MSC v.1938 64 bit (AMD64)]",
+  "os": "Windows",
+  "os_release": "10",
+  "cpu": "AMD64 Family 23 Model 8 Stepping 2, AuthenticAMD",
+  "torch": "2.7.1+cu118",
+  "cuda": "11.8",
+  "gpu": "NVIDIA GeForce RTX 3070",
+  "vram_bytes": 8589410304,
+  "driver": "581.80\n581.80",
+  "numpy": "2.4.4",
+  "scipy": "1.16.2",
+  "dtype": "torch.float64",
+  "threads": 1,
+  "deterministic_algorithms": false,
+  "mode": "all",
+  "source_sha256": {
+    "train_family_pinn.py": "462189d3fc4ed9afc2e04bf4a870c735977ea1a3a3e491440a37663127646383",
+    "e4_unified_spectral_gwn.pt": "0f084e9a2103f23be55c650ea908dcb34960236f3575c3e25ee6f5c5fea54553",
+    "A_evaluation_points.npz": "d47d20d2fdb8bf91d1d3150a0ed38a84d8447474f7933f939e3ddd1030ed1f0e",
+    "archived_baseline.json": "158104d4789b860c446bb5e9e6867927eea67f01f216df1909e32122cd3ec873"
+  },
+  "script_sha256": {
+    "run_revision.py": "b334749eb121d4b268b6b62cb273011ce600db9c319c908942acebfcb51b921d",
+    "protocol.py": "6046ac281f9c800d789fe7615d5f810f6374b1f84340a4e2435a4b372a87e858",
+    "verify_results.py": "933967b898fbb2d8183037fac819f58ef5d69211686b134352e5e625439f8d95"
+  }
+}

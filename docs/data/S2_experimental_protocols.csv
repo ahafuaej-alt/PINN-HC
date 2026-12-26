@@ -6,7 +6,7 @@ P01,Validation / test,"4,000 validation per familiar (321 spatial/9 time); 15,00
 P01,Optimizer,"Adam 2,000, 1.6 × 10^(-3) cosine; L-BFGS ≤30×300, history100, strong Wolfe, tolerances 1 × 10^(-16); fresh fixed L-BFGS cloud; patience6, minimum improvement 1 × 10^(-4) fraction"
 P01,Reference use,No reference in loss; truncated analytical series used for validation/checkpoint selection and test
 P01,Timing / hardware,RTX3070; per-run timer includes model initialization through final test; data/reference preparation outside
-P01,Interpretation,Aggregate objective and reference-validation histories; component histories are presented separately for the short-budget cube diagnostics (P06).
+P01,Interpretation,Aggregate objective and reference-validation histories; component histories are presented separately for the short-budget cube diagnostics (P06) and the instrumented seed-42 full-budget repetition (P11).
 P02,Protocol,Matched cube AD/AD/FD benchmark
 P02,Design / seeds,"A second-order AD (1 output); B mixed first-order AD (4 outputs); C mixed FD (4 outputs); paired seeds 42,137,2026"
 P02,Training sample,"2,500; 300 Adam; resample250; half-time squared"
@@ -38,7 +38,7 @@ P05,Validation / test,Validation mean over seven domains; test remains independe
 P05,Optimizer,As P01
 P05,Reference use,Reference-based validation; aggregate loss only
 P05,Timing / hardware,RTX3070
-P05,Interpretation,Aggregate objective and validation error only; component curves refer to P06.
+P05,Interpretation,Aggregate objective and validation error only; individual component curves are provided separately for P06 and P11.
 P06,Protocol,Short-budget component histories
 P06,Design / seeds,"Separate CPU diagnostics for A/B/C, seed42; 300 Adam updates"
 P06,Training sample,"2,500 points; resample250; pre-update loss components; gradient accumulation in blocks 500 (A), 1,250 (B/C)"
@@ -79,3 +79,19 @@ P10,Optimizer,No optimizer for verification runs
 P10,Reference use,2D FEM not in loss; specialist 3D anchor data in loss; unified-model and reduced-budget references excluded from loss
 P10,Timing / hardware,CPU numerical verification
 P10,Interpretation,Fixed-parameter derivative agreement does not establish sensitivity of trained solutions to the finite-difference step.
+P11,Protocol,"Full-budget unified model, individual physics-loss recording"
+P11,Design / seeds,Seed 42 rerun of P01; unchanged objective and forward/gradient arithmetic
+P11,Training sample,"2,500/domain; 2,000 Adam updates; resample 250; fresh fixed L-BFGS batch"
+P11,Validation / test,"Same 4,000 validation and independent 15,000 familiar / 8,000 transfer points per domain as P01"
+P11,Optimizer,"As P01; 30 blocks completed, 9,000 iterations, 9,626 closures; block 29 retained"
+P11,Reference use,"Analytical reference only for validation, checkpoint selection and test"
+P11,Timing / hardware,RTX 3070; component recording and checkpoint saving add work; no matched cost claim
+P11,Interpretation,"Four per-domain MSEs logged at each Adam pre-update, eight post-update measurements, every closure and each L-BFGS block endpoint. Closure trials are not accepted iterations."
+P12,Protocol,"Descriptors, activation basis/adaptivity and geometric-gradient normalization"
+P12,Design / seeds,"Six configurations; seeds 42, 137 and 2026; matched linear initialization and collocation batches within seed"
+P12,Training sample,384/domain; 300 Adam updates; resample 75; fresh fixed L-BFGS batch
+P12,Validation / test,"Same validation/test clouds as P01; seven familiar, five radius transfer and separate reduced-height cylinder"
+P12,Optimizer,"Adam 300; cosine schedule; four L-BFGS blocks capped at 25 iterations, no patience stop"
+P12,Reference use,Reference temperatures used for validation-based selection and testing only
+P12,Timing / hardware,RTX 3070; all six configurations trained under same budget
+P12,Interpretation,Three descriptor channels masked rather than removed; four and nine functions matched in initial sine probability. The contrasts apply to the common reduced optimization budget.

@@ -4,7 +4,9 @@ Daniil S. Belkin, Adnan F. Alhaj Hasan, Anastasia P. Koroleva
 
 Computational materials for transient heat conduction: a verified 2D reference problem, separately trained 3D solvers, and a unified spectrally normalized model for a specified family of cubes, cylinders and spheres. The unified model is optimized using physical residuals; analytical reference values guide checkpoint selection and stopping. Its applicability is tested on familiar domains, smaller radii, changed aspect ratio and a different shape class. No arbitrary-geometry or universal computational-efficiency guarantee is made.
 
-Versioned computational materials: [v1.1.1](https://github.com/ahafuaej-alt/PINN-HC/tree/v1.1.1).
+Versioned computational materials: [v1.2.0](https://github.com/ahafuaej-alt/PINN-HC/tree/v1.2.0).
+
+The release includes [full-budget physical loss histories and six paired representation configurations](reproducibility/controlled_experiments/README.md), with recorded checkpoints, collocation arrays, numerical data and reproduction programs.
 
 ## Start here
 

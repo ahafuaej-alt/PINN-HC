@@ -20,6 +20,7 @@ The first verifies source and package SHA-256 values, JSON/JSONL/Python structur
 | Location | Content |
 |---|---|
 | [full_budget/](full_budget/) | Three independently trained checkpoints, original source/checkpoint, evaluation arrays, errors and aggregate histories. |
+| [controlled_experiments/](controlled_experiments/) | Instrumented full-budget seed 42, 18 paired representation runs, exact training samples, checkpoints and component histories. |
 | [gpu_benchmark/](gpu_benchmark/) | A/B/C benchmark, nine checkpoints, raw measurements, memory, OOM outcomes and derivative control. |
 | [representation/](representation/) | Four-arm and E1-D programs, 15 recorded metrics, fingerprints and protocols; trained weights unavailable. |
 | [numerical_checks/](numerical_checks/) | Diagnostics, reference, residual, early-time, stencil, prism, timing and sensitivity checks. |

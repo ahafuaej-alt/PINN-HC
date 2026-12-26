@@ -1,0 +1,6 @@
+﻿State,Scale factor,x compat.,y compat.,z compat.,Heat equation,Total objective,Validation (%)
+Adam initialization,1,0.42118,0.28089,0.057961,4.9755,5.7355,—
+"After Adam 2,000",0.001,5.2796,5.8402,3.8978,8.3415,23.359,5.01316
+First L-BFGS closure,0.001,5.4099,6.1034,3.8304,8.5297,23.873,—
+Block 29 (selected),0.00001,1.5558,1.6866,1.7172,1.7142,6.6738,0.17819
+Block 30 (last),0.00001,1.4531,1.5774,1.5984,1.5991,6.2281,0.17015

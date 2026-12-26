@@ -1,0 +1,48 @@
+{
+  "status": "PASS",
+  "relative_l2_percent": {
+    "cube": 0.2433265392651325,
+    "cyl_R.50_H1": 0.18670351380402528,
+    "cyl_R.40_H1": 0.19386631138002436,
+    "cyl_R.30_H1": 0.26288194099161216,
+    "sphere_R.50": 0.14679632031527995,
+    "sphere_R.42": 0.1400058023114917,
+    "sphere_R.35": 0.18866329669470533,
+    "sphere_R.30": 0.41528636560737453,
+    "sphere_R.25": 0.752525070073762,
+    "sphere_R.22": 1.0839006416725105,
+    "cyl_R.25_H1": 0.7850468611705022,
+    "cyl_R.20_H1": 2.176942606192932,
+    "cyl_R.50_H.70": 8.805419432286921,
+    "mean_train7": 0.19460624639461016,
+    "mean_radius_transfer5": 1.0427403089434162,
+    "mean_transfer6": 2.336520162834
+  },
+  "metadata": {
+    "gpu": "NVIDIA GeForce RTX 3070",
+    "vram_bytes": 8589410304,
+    "torch": "2.7.1+cu118",
+    "cuda": "11.8",
+    "numpy": "2.4.4",
+    "scipy": "1.16.2",
+    "python": "3.11.9 (tags/v3.11.9:de54cf5, Apr  2 2024, 10:12:12) [MSC v.1938 64 bit (AMD64)]",
+    "os": "Windows-10-10.0.19042-SP0",
+    "cpu": "AMD64 Family 23 Model 8 Stepping 2, AuthenticAMD",
+    "dtype": "float64",
+    "deterministic_algorithms": false,
+    "source_sha256": "462189d3fc4ed9afc2e04bf4a870c735977ea1a3a3e491440a37663127646383",
+    "checkpoint_sha256": "0f084e9a2103f23be55c650ea908dcb34960236f3575c3e25ee6f5c5fea54553",
+    "samples_sha256": "d47d20d2fdb8bf91d1d3150a0ed38a84d8447474f7933f939e3ddd1030ed1f0e",
+    "sphere_center": {
+      "times": [
+        0.0,
+        0.01,
+        0.1,
+        1.0,
+        20.0
+      ],
+      "series_error": 2.7755575615628914e-17,
+      "steady_error": 2.2365719800215844e-06
+    }
+  }
+}

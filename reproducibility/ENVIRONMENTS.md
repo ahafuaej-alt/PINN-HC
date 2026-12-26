@@ -52,3 +52,5 @@ The dependency check is metadata-only. It does not establish hardware or runtime
 ## Historical dependencies
 
 The [historical requirements](../requirements-historical.txt) are separate from the current solver. The executed 2D notebook imports the SiriusPhysNet sampler; its exact historical version was not recovered. See [LIMITATIONS.md](LIMITATIONS.md).
+
+The instrumented full-budget seed-42 repetition and six paired configurations use the recorded FP64 CUDA environment detailed in [environment.json](controlled_experiments/records/environment.json). See also the [experimental protocol](controlled_experiments/README.md).

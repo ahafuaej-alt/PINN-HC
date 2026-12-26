@@ -48,3 +48,11 @@ For full-budget repetitions and paired representation runs, analytical reference
 ## Earlier historical materials
 
 The original [v1.0.0 release](https://github.com/ahafuaej-alt/PINN-HC/tree/v1.0.0) documented the corrected CPU evaluation environment. The root requirements.txt retains that evaluation environment. Historical notebooks may contain optional dependencies (e.g. Plotly, tqdm, notebook tooling and a SiriusPhysNet sampler import in the recorded 2D notebook) not covered by the current solver environment. The exact previously executed notebook environment is not established; consult the original records and do not treat archived notebooks as the supported current solver. In particular, experiments/notebooks/run_notebook.py is a historical artifact runner: setting FORCE_RETRAIN=False does not prevent training when the expected save_k1/e4_unified.pt is missing from its notebook working directory. Use release_solver.evaluate instead for the deposited final fixed-checkpoint model. The legacy src/k1_gfeat_eval.py expects a checkpoint named e4_unified_rich.pt that is not present under that exact name in the release; no substitute checkpoint is assumed to be equivalent. The baseline diagnostic in src/k1_error_diag.py uses K1_CKPT or a local save_k1 path; for supported baseline evaluation use release_solver.baseline_diagnostic, which resolves the deposited baseline checkpoint directly.
+
+## Full-budget physical histories and six-configuration comparison
+
+See [the experimental records and reproducibility instructions](controlled_experiments/README.md). Verify the complete deposited runs without third-party dependencies:
+
+```bash
+python reproducibility/controlled_experiments/verify_results.py reproducibility/controlled_experiments/records
+```

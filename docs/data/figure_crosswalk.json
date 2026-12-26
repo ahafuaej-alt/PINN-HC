@@ -234,7 +234,15 @@
   },
   {
     "number": 27,
-    "caption": "Figure 27. Methodological procedures for extending a verified 2D PINN model to a 3D solver (upper panel) and evaluating the applicability of the unified spectrally normalized model to a new domain (lower panel). Both procedures incorporate verification and conditional acceptance. Dashed outlines and arrows indicate corrective actions and repeated verification.",
+    "caption": "Figure 27. Individual physical loss histories of the full budget unified model (seed 42). Each term is the sum of its mean squared residual over seven training domains. (a) Adam pre-update values; open symbols mark post-update measurements on the preceding collocation batch and dotted lines denote resampling. (b) L-BFGS values at the first closure (block 0) and accepted block endpoints on the fresh fixed batch; the dashed line marks selected block 29. Both vertical axes are logarithmic. The 9626 closure evaluations are distinct from the 9000 recorded L-BFGS iterations.",
+    "src": "assets/manuscript/figure-27.png",
+    "provenance": "Embedded artwork from main manuscript; recorded full-budget component histories",
+    "manuscript_sha256": "dafb8c2bb0e501d50363eb51884abfacbaa932ef3028ce873a946d9418aaa52b",
+    "display_sha256": "dafb8c2bb0e501d50363eb51884abfacbaa932ef3028ce873a946d9418aaa52b"
+  },
+  {
+    "number": 28,
+    "caption": "Figure 28. Methodological procedures for extending a verified 2D PINN model to a 3D solver (upper panel) and evaluating the applicability of the unified spectrally normalized model to a new domain (lower panel). Both procedures incorporate verification and conditional acceptance. Dashed outlines and arrows indicate corrective actions and repeated verification.",
     "src": "assets/figures/figure-26.png",
     "provenance": "Embedded artwork from final manuscript",
     "manuscript_sha256": "52591ae4d9d11c1c39af710e4ab90e2997d1c8533336a4b3ea6e3729bcc157fe",
